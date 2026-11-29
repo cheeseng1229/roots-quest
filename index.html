@@ -183,6 +183,47 @@
   .note { margin: 18px 0 0; font: 12px/1.6 var(--mono); color: var(--stage-muted); max-width: 90ch; }
   .note b { color: var(--stage-fg); font-weight: 500; }
 
+  /* Phones 5–6: What's new + Rewards hub (catalogue synced from Lark via sync.py → data.json) */
+  .hubscroll { flex: 1; min-height: 0; overflow-y: auto; padding: 2px 14px 14px; }
+  .seg { display: flex; gap: 6px; padding: 4px 22px 10px; }
+  .seg .chip { font-size: 11.5px; }
+  .promo { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 13px 14px; margin-bottom: 9px; position: relative; }
+  .promo.foryou { border-color: var(--leaf); box-shadow: 0 0 0 1px var(--leaf); }
+  .promo .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .ptype { font: 700 9.5px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 7px; border-radius: 999px; background: var(--t-table); color: #234e86; }
+  .ptype.t-new-dish { background: var(--t-friend); color: #33601d; } .ptype.t-seasonal { background: var(--t-snap); color: #8e2c17; }
+  .ptype.t-off-peak, .ptype.t-double-seeds { background: var(--t-review); color: #7a4c06; } .ptype.t-birthday, .ptype.t-referral { background: var(--t-pass); color: #4b3592; }
+  .ptype.t-win-back { background: var(--t-streak); color: #8a2a5c; }
+  .fy { font: 700 9.5px/1 var(--mono); letter-spacing: 0.08em; color: #3f6e24; }
+  .promo h4 { margin: 0 0 4px; font: 700 15px/1.2 var(--display); letter-spacing: -0.01em; }
+  .promo p { margin: 0; font-size: 12px; line-height: 1.45; color: var(--muted); }
+  .promo .foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; gap: 8px; }
+  .promo .when { font: 500 10.5px/1.3 var(--mono); color: var(--muted); }
+  .cta { border: 0; cursor: pointer; font: 700 11.5px/1 var(--sans); padding: 8px 11px; border-radius: 999px; background: var(--ink); color: #f3f1e6; white-space: nowrap; }
+  .cta:focus-visible, .redeem:focus-visible { outline: 2px solid var(--turmeric); outline-offset: 2px; }
+  .balance { margin: 4px 14px 10px; padding: 14px 16px; border-radius: 18px; background: linear-gradient(135deg, #1f2a17, #2e3c22); color: #f3f1e6; display: flex; justify-content: space-between; align-items: flex-end; }
+  .balance .bl { font: 500 10px/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: rgba(243,241,230,0.6); }
+  .balance .bn { font: 800 30px/1 var(--display); margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .balance .bn small { font: 500 12px var(--sans); color: rgba(243,241,230,0.6); }
+  .balance .hint { font: 500 10.5px/1.35 var(--mono); color: rgba(243,241,230,0.7); text-align: right; max-width: 15ch; }
+  .rw { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 11px 12px; margin-bottom: 8px; }
+  .rw.best { border-color: var(--turmeric); box-shadow: 0 0 0 1px var(--turmeric); }
+  .rw b { font: 700 13.5px/1.2 var(--display); }
+  .rw .rd { grid-column: 1; font-size: 11.5px; line-height: 1.35; color: var(--muted); }
+  .rw .rs { grid-column: 1; font: 700 10.5px/1 var(--mono); color: #3f6e24; margin-top: 3px; }
+  .redeem { grid-column: 2; grid-row: 1 / span 3; border: 0; cursor: pointer; font: 700 12px/1 var(--sans); padding: 9px 12px; border-radius: 999px; background: var(--turmeric); color: var(--ink); }
+  .redeem:disabled { background: var(--line); color: var(--muted); cursor: not-allowed; font-size: 10.5px; }
+  .hublabel { font: 700 10px/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 10px 4px 8px; display: flex; justify-content: space-between; }
+  .phone .sheet { position: absolute; inset: 12px; border-radius: 44px; background: rgba(18,20,15,0.55); display: none; align-items: flex-end; z-index: 6; }
+  .phone .sheet.open { display: flex; }
+  .sheet .card { width: 100%; background: var(--paper); color: var(--ink); border-radius: 28px 28px 44px 44px; padding: 22px 22px 30px; text-align: center; }
+  .sheet h3 { margin: 0 0 4px; font: 800 22px/1.1 var(--display); letter-spacing: -0.02em; }
+  .sheet p { margin: 0 auto; font-size: 12.5px; color: var(--muted); max-width: 30ch; }
+  .sheet svg.qr { width: 150px; height: 150px; margin: 14px auto 8px; display: block; }
+  .sheet .code { font: 700 20px/1 var(--mono); letter-spacing: 0.12em; }
+  .sheet .start { margin: 16px 0 0; width: 100%; }
+  .empty { font: 12px/1.5 var(--mono); color: var(--muted); padding: 20px 8px; text-align: center; }
+
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 
@@ -206,7 +247,7 @@
 <div class="stage-bar" data-od-id="stage-bar">
   <span>Hi-fi prototype · iPhone</span>
   <span class="word">roots<i>.</i>quest</span>
-  <span>Roots Bangsar · 4 screens</span>
+  <span>Roots Bangsar · 6 screens</span>
 </div>
 
 <div class="phones" data-od-id="stage">
@@ -256,7 +297,7 @@
       </div>
       <nav class="tabbar" aria-label="App tabs">
         <div class="tab"><svg><use href="#home"/></svg>Today</div>
-        <div class="tab"><svg><use href="#book"/></svg>Passport</div>
+        <div class="tab"><svg><use href="#bell"/></svg>New</div>
         <div class="tab center"><div class="fab"><svg width="22" height="22"><use href="#scan"/></svg></div></div>
         <div class="tab"><svg><use href="#gift"/></svg>Rewards</div>
         <div class="tab active"><svg><use href="#me"/></svg>Me</div>
@@ -282,7 +323,7 @@
       <div class="quests" data-od-id="quests" role="group" aria-label="Tonight's quests"></div>
       <nav class="tabbar" data-od-id="tabbar-today" aria-label="App tabs">
         <div class="tab active"><svg><use href="#home"/></svg>Today</div>
-        <div class="tab"><svg><use href="#book"/></svg>Passport</div>
+        <div class="tab"><svg><use href="#bell"/></svg>New</div>
         <div class="tab center"><div class="fab"><svg width="22" height="22"><use href="#scan"/></svg></div></div>
         <div class="tab"><svg><use href="#gift"/></svg>Rewards</div>
         <div class="tab"><svg><use href="#me"/></svg>Me</div>
@@ -308,11 +349,63 @@
       <button class="start" id="d-cta" type="button"></button>
       <nav class="tabbar" aria-label="App tabs">
         <div class="tab active"><svg><use href="#home"/></svg>Today</div>
-        <div class="tab"><svg><use href="#book"/></svg>Passport</div>
+        <div class="tab"><svg><use href="#bell"/></svg>New</div>
         <div class="tab center"><div class="fab"><svg width="22" height="22"><use href="#scan"/></svg></div></div>
         <div class="tab"><svg><use href="#gift"/></svg>Rewards</div>
         <div class="tab"><svg><use href="#me"/></svg>Me</div>
       </nav>
+    </div>
+  </div>
+
+  <!-- Phone 5: what's new (promotions from Lark, ranked by Taste AI) -->
+  <div class="phone" data-od-id="phone-new">
+    <div class="screen">
+      <div class="status"><span>7:44</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
+      <div class="head">
+        <div><div class="hi">Fresh at Roots</div><h2>What's new</h2></div>
+        <span class="ai">TASTE AI</span>
+      </div>
+      <div class="seg" role="group" aria-label="Filter promotions">
+        <button type="button" class="chip" data-f="foryou" aria-pressed="true">For you</button>
+        <button type="button" class="chip" data-f="all" aria-pressed="false">All offers</button>
+      </div>
+      <div class="hubscroll" id="promos" aria-live="polite"><p class="empty">Loading offers…</p></div>
+      <nav class="tabbar" aria-label="App tabs">
+        <div class="tab"><svg><use href="#home"/></svg>Today</div>
+        <div class="tab active"><svg><use href="#bell"/></svg>New</div>
+        <div class="tab center"><div class="fab"><svg width="22" height="22"><use href="#scan"/></svg></div></div>
+        <div class="tab"><svg><use href="#gift"/></svg>Rewards</div>
+        <div class="tab"><svg><use href="#me"/></svg>Me</div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Phone 6: rewards (catalogue from Lark; redemption shows a code for staff) -->
+  <div class="phone" data-od-id="phone-rewards">
+    <div class="screen">
+      <div class="status"><span>7:45</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
+      <div class="head"><div><div class="hi">Trade your seeds</div><h2>Rewards</h2></div></div>
+      <div class="balance">
+        <div><div class="bl">Your seeds</div><div class="bn" id="bal">1,240 <small>seeds</small></div></div>
+        <div class="hint" id="bal-hint"></div>
+      </div>
+      <div class="hubscroll" id="rewards" aria-live="polite"><p class="empty">Loading rewards…</p></div>
+      <nav class="tabbar" aria-label="App tabs">
+        <div class="tab"><svg><use href="#home"/></svg>Today</div>
+        <div class="tab"><svg><use href="#bell"/></svg>New</div>
+        <div class="tab center"><div class="fab"><svg width="22" height="22"><use href="#scan"/></svg></div></div>
+        <div class="tab active"><svg><use href="#gift"/></svg>Rewards</div>
+        <div class="tab"><svg><use href="#me"/></svg>Me</div>
+      </nav>
+    </div>
+    <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="card">
+        <h3 id="sheet-title"></h3>
+        <p>Show this to staff. Seeds come off your card when they scan it.</p>
+        <svg class="qr" id="qr" viewBox="0 0 21 21" role="img" aria-label="Redemption QR code"></svg>
+        <div class="code" id="code"></div>
+        <button class="start" id="sheet-done" type="button">Done</button>
+      </div>
     </div>
   </div>
 </div>
@@ -330,6 +423,7 @@
     <div class="row"><span class="obj">Exposure</span><h3>Shared green goal</h3><p>Every guest's seeds count toward one public tree target. Milestones, level-ups and the monthly wall feature are made to be screenshotted and shared.</p><div class="kpi">Profile visits · new followers · branded searches</div></div>
   </div>
   <p class="note"><b>Green goal:</b> only show a tree count Roots actually funds through a named planting partner, with receipts. A made-up number counts as greenwashing and will hurt reviews.</p>
+  <p class="note"><b>One hub:</b> Rewards and What's new read the catalogue Roots manages in Lark (synced to data.json). Taste AI ranks each offer against the guest's profile. Advocado and Inline are read-only: Advocado supplies visits and spend, Inline supplies bookings, and every seed and redemption is recorded in Lark.</p>
   <p class="note"><b>Rule for reviews:</b> seeds are given for posting a review, whatever the stars. Google's policy bans rewarding only positive reviews, and accounts that do it can lose reviews. More good reviews come from asking happy guests at the right moment, not from paying for stars.</p>
 </section>
 
@@ -441,11 +535,90 @@
       const v = b.dataset.v, cur = prefs[key];
       prefs[key] = o.single ? [v] : cur.includes(v) ? cur.filter(x => x !== v) : [...cur, v];
       box.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', prefs[key].includes(c.dataset.v)));
-      renderPicks();
+      renderPicks(); renderHub();
     });
   });
   renderPicks();
   console.assert(!rank(prefs).top.some(r => r.d.a.includes('nuts')), 'allergen filter failed');
+
+  /* Hub: rewards and promotions come from data.json, exported from the Lark base by sync.py.
+     shortcut: the guest's seed balance and segment are demo values; the real app reads them from the Lark Seed Ledger. */
+  const ME = { seeds: 1240, segment: 'Champion' };
+  let HUB = null, filter = 'foryou';
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const fmt = n => n.toLocaleString('en-MY');
+  const likes = () => new Set([...prefs.cuisine, ...prefs.taste, ...(prefs.diet[0] === 'vegan' ? ['vegan'] : [])]);
+  const score = tags => { const l = likes(); return tags.filter(t => l.has(t)).length; };
+  const until = d => d ? 'Until ' + new Date(d + 'T00:00').toLocaleDateString('en-MY', { day: 'numeric', month: 'short' }) : 'Ongoing';
+
+  function rewardRow(r, best) {
+    const ok = r.seeds <= ME.seeds;
+    return `<div class="rw${best ? ' best' : ''}"><b>${esc(r.name)}</b>
+      <button type="button" class="redeem" data-name="${esc(r.name)}" data-seeds="${r.seeds}"${ok ? '' : ' disabled'}>${ok ? 'Redeem' : 'Need ' + fmt(r.seeds - ME.seeds)}</button>
+      <span class="rd">${esc(r.desc)}</span><span class="rs">${fmt(r.seeds)} seeds</span></div>`;
+  }
+
+  function renderHub() {
+    if (!HUB) return;
+    const mine = HUB.promotions
+      .filter(p => p.segments.includes('Everyone') || p.segments.includes(ME.segment))
+      .map(p => ({ ...p, s: score(p.tags) + (p.segments.includes(ME.segment) ? 1 : 0) }))
+      .sort((a, b) => b.s - a.s);
+    const shown = filter === 'foryou' ? mine.filter(p => p.s > 0) : mine;
+    $('promos').innerHTML = shown.length ? shown.map(p => `
+      <article class="promo${p.s > 0 ? ' foryou' : ''}">
+        <div class="top"><span class="ptype t-${p.type.toLowerCase().replace(/\s+/g, '-')}">${esc(p.type)}</span>${p.s > 0 ? '<span class="fy">✦ FOR YOU</span>' : ''}</div>
+        <h4>${esc(p.title)}</h4><p>${esc(p.desc)}</p>
+        <div class="foot"><span class="when">${until(p.ends)}${p.seeds ? ' · +' + p.seeds + ' seeds' : ''}</span><button type="button" class="cta">${esc(p.cta || 'See details')}</button></div>
+      </article>`).join('') : '<p class="empty">Nothing matches your taste profile yet. Try "All offers".</p>';
+
+    const rs = HUB.rewards.map(r => ({ ...r, s: score(r.tags) }));
+    const best = rs.filter(r => r.seeds <= ME.seeds).sort((a, b) => b.s - a.s || b.seeds - a.seeds)[0];
+    const next = rs.filter(r => r.seeds > ME.seeds).sort((a, b) => a.seeds - b.seeds)[0];
+    $('bal').innerHTML = `${fmt(ME.seeds)} <small>seeds</small>`;
+    $('bal-hint').textContent = next ? `${fmt(next.seeds - ME.seeds)} more for ${next.name}` : 'Enough for any reward';
+    $('rewards').innerHTML = (best ? `<div class="hublabel"><span>Best for you</span><span class="ai">TASTE AI</span></div>${rewardRow(best, true)}` : '') +
+      `<div class="hublabel"><span>All rewards</span><span>${rs.length}</span></div>` + rs.filter(r => r !== best).map(r => rewardRow(r)).join('');
+  }
+
+  function qr(text) { // shortcut: QR-style pattern seeded by the code, not scannable; swap in a QR library when staff scanning is built
+    const finders = [[0, 0], [14, 0], [0, 14]];
+    let h = 0, out = '';
+    for (const c of text) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+    for (let y = 0; y < 21; y++) for (let x = 0; x < 21; x++) {
+      const f = finders.find(([fx, fy]) => x >= fx && x < fx + 7 && y >= fy && y < fy + 7);
+      let on;
+      if (f) { const dx = x - f[0], dy = y - f[1]; on = dx === 0 || dx === 6 || dy === 0 || dy === 6 || (dx > 1 && dx < 5 && dy > 1 && dy < 5); }
+      else { h = (h * 1103515245 + 12345) >>> 0; on = (h >>> 16) & 1; }
+      if (on) out += `<rect x="${x}" y="${y}" width="1" height="1"/>`;
+    }
+    return out;
+  }
+
+  const closeSheet = () => $('sheet').classList.remove('open');
+  $('rewards').addEventListener('click', e => {
+    const b = e.target.closest('.redeem'); if (!b || b.disabled) return;
+    const code = 'RQ-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+    ME.seeds -= +b.dataset.seeds; // demo: the real deduction is written to the Lark Seed Ledger when staff scan the code
+    $('sheet-title').textContent = b.dataset.name;
+    $('code').textContent = code;
+    $('qr').innerHTML = qr(code);
+    $('sheet').classList.add('open');
+    $('sheet-done').focus();
+    renderHub();
+  });
+  $('sheet-done').addEventListener('click', closeSheet);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+  document.querySelector('.seg').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    filter = b.dataset.f;
+    document.querySelectorAll('.seg .chip').forEach(c => c.setAttribute('aria-pressed', c === b));
+    renderHub();
+  });
+  fetch('data.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
+    HUB = d; renderHub();
+    console.assert(!$('rewards').querySelector('.best .redeem:disabled'), 'best-for-you reward must be affordable');
+  }).catch(() => { $('promos').innerHTML = $('rewards').innerHTML = '<p class="empty">Couldn’t load offers right now.</p>'; });
 </script>
 </body>
 </html>

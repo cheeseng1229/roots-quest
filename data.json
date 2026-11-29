@@ -1,0 +1,166 @@
+{
+ "updated": "2026-11-29 16:15",
+ "rewards": [
+  {
+   "name": "Kombucha",
+   "type": "Drink",
+   "seeds": 250,
+   "desc": "Our house-brewed kombucha, any flavour.",
+   "tags": [
+    "drinks",
+    "tangy",
+    "fresh"
+   ]
+  },
+  {
+   "name": "Box of drip coffee",
+   "type": "Jar",
+   "seeds": 300,
+   "desc": "Ten single-origin drip bags to take home.",
+   "tags": [
+    "drinks"
+   ]
+  },
+  {
+   "name": "House sambal jar",
+   "type": "Jar",
+   "seeds": 350,
+   "desc": "The sambal from our laksa, in a jar.",
+   "tags": [
+    "Malaysian",
+    "spicy"
+   ]
+  },
+  {
+   "name": "RM10 dining voucher",
+   "type": "Voucher",
+   "seeds": 400,
+   "desc": "RM10 off your next bill.",
+   "tags": [
+    "savoury"
+   ]
+  },
+  {
+   "name": "Grandma Laksa Pizza 9\"",
+   "type": "Dish",
+   "seeds": 600,
+   "desc": "Laksa-spiced 9-inch pizza, a Roots classic.",
+   "tags": [
+    "Malaysian",
+    "Italian",
+    "spicy",
+    "rich"
+   ]
+  },
+  {
+   "name": "Sundried Tomato Olio",
+   "type": "Dish",
+   "seeds": 700,
+   "desc": "Sundried tomato olio pasta, on us.",
+   "tags": [
+    "Italian",
+    "savoury"
+   ]
+  }
+ ],
+ "promotions": [
+  {
+   "title": "New: Gochujang tofu bowl",
+   "desc": "Our newest Signature. Spicy, sweet and rich. Try it this week for bonus seeds and a Passport stamp.",
+   "type": "New dish",
+   "starts": "2026-12-01",
+   "ends": "2026-12-31",
+   "seeds": 80,
+   "tags": [
+    "Korean",
+    "spicy",
+    "rich"
+   ],
+   "segments": [
+    "Everyone"
+   ],
+   "cta": "Try it tonight"
+  },
+  {
+   "title": "Double seeds, Tue–Thu 3–6pm",
+   "desc": "Quiet-hour visits earn double seeds on every quest. Perfect for a late lunch or kopi break.",
+   "type": "Off-peak",
+   "starts": "2026-12-01",
+   "ends": "2027-01-31",
+   "seeds": 50,
+   "tags": [
+    "drinks",
+    "fresh"
+   ],
+   "segments": [
+    "Everyone"
+   ],
+   "cta": "Book on Inline"
+  },
+  {
+   "title": "Christmas Table Quest",
+   "desc": "Tables that reach RM300 unlock a jug of house kombucha. Book your year-end makan with the gang.",
+   "type": "Seasonal",
+   "starts": "2026-12-01",
+   "ends": "2026-12-31",
+   "seeds": 120,
+   "tags": [
+    "group",
+    "drinks"
+   ],
+   "segments": [
+    "Everyone",
+    "Champion"
+   ],
+   "cta": "Book on Inline"
+  },
+  {
+   "title": "We miss you: RM15 off",
+   "desc": "It's been a while. Come back before the new year for RM15 off a bill of RM80 and 150 seeds.",
+   "type": "Win-back",
+   "starts": "2026-12-01",
+   "ends": "2026-12-31",
+   "seeds": 150,
+   "tags": [
+    "savoury"
+   ],
+   "segments": [
+    "Win back - valuable",
+    "One-timer"
+   ],
+   "cta": "Book on Inline"
+  },
+  {
+   "title": "Birthday month treat",
+   "desc": "15% off the whole table and 100 seeds during your birthday month. Bring the cake candles, we'll bring the dessert.",
+   "type": "Birthday",
+   "starts": "2026-12-01",
+   "ends": "2027-12-31",
+   "seeds": 100,
+   "tags": [
+    "sweet",
+    "group"
+   ],
+   "segments": [
+    "Everyone"
+   ],
+   "cta": "Book on Inline"
+  },
+  {
+   "title": "Bring-a-friend week: triple seeds",
+   "desc": "Every first-timer you bring earns you 360 seeds instead of 120. Your friend starts with 2 seeds too.",
+   "type": "Referral",
+   "starts": "2026-12-08",
+   "ends": "2026-12-14",
+   "seeds": 240,
+   "tags": [
+    "group"
+   ],
+   "segments": [
+    "Champion",
+    "Loyal - keep warm"
+   ],
+   "cta": "Invite a friend"
+  }
+ ]
+}
