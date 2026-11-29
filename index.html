@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Eat, share and bring friends to earn seeds at Roots Bangsar.">
+<meta property="og:title" content="Roots Quest">
+<meta property="og:description" content="Every visit grows something. Eat, share and bring friends to earn seeds at Roots Bangsar.">
+<meta property="og:type" content="website">
+<title>Roots Quest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<style>
+  /* Layout: dark soil stage, three phones in a row (wraps), then an objective map that ties each quest to a business goal. Single dark look by choice. */
+  :root {
+    color-scheme: dark;
+    --soil: #12140f;          /* stage */
+    --soil-2: #1c2018;
+    --leaf: #7fae5a;          /* spotlight + growth */
+    --turmeric: #f0a531;      /* accent */
+    --chili: #e2553a;
+    --stage-fg: #eef0e6;
+    --stage-muted: #a3a898;
+    --paper: #fbfaf5;         /* phone screen */
+    --ink: #1d2118;
+    --muted: #6b7062;
+    --line: #e7e6dc;
+    --t-review: #ffe7b8; --g-review: #e39a1f;
+    --t-snap: #ffdcd3;   --g-snap: #e2553a;
+    --t-friend: #dcefd0; --g-friend: #5d9a3b;
+    --t-pass: #e9e1fb;   --g-pass: #8a6ad8;
+    --t-table: #d7e8fb;  --g-table: #3f7fd1;
+    --t-streak: #fbdcec; --g-streak: #d4589a;
+    --display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+    --sans: 'Instrument Sans', -apple-system, 'Segoe UI', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(ellipse 70% 45% at 50% -8%, rgba(127,174,90,0.22), transparent 70%),
+      radial-gradient(ellipse 40% 30% at 85% 10%, rgba(240,165,49,0.10), transparent 70%),
+      var(--soil);
+    color: var(--stage-fg);
+    font: 14px/1.5 var(--sans);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0 48px;
+  }
+  .stage-bar { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; max-width: 1180px; margin: 0 auto; padding-block: 22px; font: 500 11px/1 var(--mono); color: var(--stage-muted); letter-spacing: 0.18em; text-transform: uppercase; }
+  .stage-bar .word { font: 800 24px/1 var(--display); color: var(--stage-fg); letter-spacing: -0.02em; text-transform: none; }
+  .stage-bar .word i { color: var(--turmeric); font-style: normal; }
+
+  .phones { display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; padding-block: 8px 40px; }
+  .phone { width: min(360px, 100%); height: 780px; background: #050604; border-radius: 56px; padding: 12px; position: relative; flex-shrink: 0; box-shadow: 0 30px 60px rgba(0,0,0,0.5), inset 0 0 0 2px rgba(255,255,255,0.05); }
+  .phone::before { content: ''; position: absolute; top: 22px; left: 50%; transform: translateX(-50%); width: 112px; height: 30px; background: #050604; border-radius: 999px; z-index: 5; }
+  .screen { height: 100%; background: var(--paper); border-radius: 44px; overflow: hidden; display: flex; flex-direction: column; color: var(--ink); }
+  .status { display: flex; justify-content: space-between; align-items: center; padding: 16px 28px 6px; font: 600 14px/1 var(--sans); }
+  .status svg { display: block; }
+  .status .right { display: flex; gap: 6px; align-items: center; }
+
+  /* Phone 1 — cover */
+  .cover { background: linear-gradient(180deg, #1f2a17 0%, #141a10 100%); color: #f3f1e6; }
+  .cover .body { flex: 1; padding: 34px 26px 0; display: flex; flex-direction: column; min-height: 0; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 7px; align-self: flex-start; font: 500 10px/1 var(--mono); letter-spacing: 0.18em; color: rgba(243,241,230,0.65); padding: 7px 10px; border: 1px solid rgba(243,241,230,0.22); border-radius: 999px; margin-bottom: 24px; }
+  .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--turmeric); }
+  .cover h1 { font: 800 50px/0.98 var(--display); letter-spacing: -0.035em; margin: 0 0 16px; text-wrap: balance; }
+  .cover h1 em { font-style: normal; color: var(--turmeric); }
+  .cover .lede { color: rgba(243,241,230,0.68); font-size: 14.5px; line-height: 1.55; margin: 0 0 16px; }
+  .cover .tip { font: 11px/1.55 var(--mono); color: rgba(243,241,230,0.45); border-top: 1px dashed rgba(243,241,230,0.2); padding-top: 12px; margin: 0; }
+  .cover .tip b { color: rgba(243,241,230,0.8); font-weight: 500; }
+  .seedrow { display: flex; gap: 6px; margin: 18px 0 0; }
+  .seedrow span { flex: 1; aspect-ratio: 1; max-width: 100%; border-radius: 50%; border: 1.5px dashed rgba(243,241,230,0.3); display: grid; place-items: center; }
+  .seedrow span.on { border: none; background: var(--leaf); }
+  .seedrow span.on svg { width: 60%; height: 60%; }
+  .seedcap { font: 10.5px/1.4 var(--mono); color: rgba(243,241,230,0.5); margin-top: 8px; letter-spacing: 0.04em; }
+  .peek { margin-top: auto; height: 96px; background: var(--paper); border-radius: 26px 26px 0 0; padding: 16px 20px; display: flex; gap: 10px; overflow: hidden; }
+  .peek > div { flex: 1; border-radius: 14px; animation: drift 6s ease-in-out infinite alternate; }
+  .peek > div:nth-child(1) { background: var(--t-review); }
+  .peek > div:nth-child(2) { background: var(--t-snap); animation-delay: -2s; }
+  .peek > div:nth-child(3) { background: var(--t-friend); animation-delay: -4s; }
+  @keyframes drift { from { transform: translateY(0); } to { transform: translateY(-10px); } }
+
+  /* Phone 2 — today */
+  .head { padding: 12px 22px 4px; display: flex; justify-content: space-between; align-items: center; }
+  .head .hi { font: 11px/1 var(--mono); color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; }
+  .head h2 { margin: 4px 0 0; font: 700 21px/1.15 var(--display); letter-spacing: -0.02em; }
+  .streak { display: flex; align-items: center; gap: 4px; padding: 7px 10px; border-radius: 999px; background: #fff1dc; color: #a8640c; font: 700 11px/1 var(--mono); }
+  .streak svg { animation: ring 2.4s ease-in-out infinite; transform-origin: 50% 20%; }
+  @keyframes ring { 0%, 70%, 100% { transform: rotate(0); } 76% { transform: rotate(14deg); } 82% { transform: rotate(-12deg); } 88% { transform: rotate(6deg); } }
+
+  .ribbon { margin: 10px 14px 10px; padding: 12px 14px; border-radius: 18px; color: #f3f1e6; background: linear-gradient(135deg, rgba(31,42,23,0.96), rgba(46,60,34,0.92)); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; }
+  .ribbon .lv { width: 40px; height: 40px; border-radius: 12px; background: var(--turmeric); color: var(--ink); display: grid; place-items: center; font: 700 15px/1 var(--mono); }
+  .ribbon .label { font: 10px/1 var(--mono); letter-spacing: 0.16em; color: rgba(243,241,230,0.55); text-transform: uppercase; }
+  .ribbon .name { font: 700 15px/1.2 var(--display); margin-top: 4px; }
+  .ribbon .xp { font: 600 11.5px/1.3 var(--mono); color: rgba(243,241,230,0.75); text-align: right; font-variant-numeric: tabular-nums; }
+  .ribbon .bar { grid-column: 1 / -1; height: 7px; border-radius: 999px; background: rgba(243,241,230,0.12); overflow: hidden; }
+  .ribbon .bar span { display: block; width: 62%; height: 100%; background: linear-gradient(90deg, var(--leaf), var(--turmeric)); border-radius: inherit; }
+  .sub { padding: 0 22px 10px; font-size: 12.5px; color: var(--muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .pill { font: 600 10.5px/1 var(--mono); padding: 4px 8px; border-radius: 999px; background: var(--ink); color: #f3f1e6; letter-spacing: 0.04em; }
+
+  .quests { padding: 2px 14px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+  .q { all: unset; box-sizing: border-box; cursor: pointer; border-radius: 18px; padding: 11px 11px 34px; position: relative; display: flex; flex-direction: column; gap: 5px; min-height: 112px; transition: transform .15s ease, box-shadow .15s ease; }
+  .q:hover { transform: translateY(-2px); }
+  .q:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 2px; }
+  .q[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--ink); }
+  .q .glyph { width: 28px; height: 28px; border-radius: 9px; display: grid; place-items: center; color: #fff; }
+  .q .title { font: 700 13.5px/1.2 var(--display); letter-spacing: -0.01em; }
+  .q .meta { font-size: 11px; line-height: 1.35; opacity: 0.72; }
+  .q .xp { position: absolute; right: 9px; bottom: 9px; font: 700 10.5px/1 var(--mono); padding: 5px 7px; border-radius: 999px; background: var(--ink); color: #f3f1e6; }
+  .q .goal { position: absolute; left: 11px; bottom: 11px; font: 500 9px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.55; }
+
+  /* Phone 3 — detail */
+  .topbar { display: flex; align-items: center; gap: 10px; padding: 8px 22px 4px; font: 500 11px/1 var(--mono); letter-spacing: 0.14em; color: var(--muted); }
+  .topbar .back { width: 30px; height: 30px; border-radius: 50%; background: var(--line); display: grid; place-items: center; color: var(--ink); }
+  .hero { margin: 8px 14px 6px; padding: 20px 20px 22px; border-radius: 24px; position: relative; overflow: hidden; transition: background .3s ease; }
+  .hero::after { content: ''; position: absolute; right: -40px; bottom: -50px; width: 160px; height: 160px; border-radius: 50%; background: rgba(255,255,255,0.18); }
+  .hero .badge { display: inline-block; font: 500 10px/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; padding: 6px 8px; border-radius: 999px; background: rgba(0,0,0,0.09); }
+  .hero .stamp { position: absolute; top: 16px; right: 16px; font: 700 10.5px/1.2 var(--mono); padding: 7px 9px; border-radius: 10px; background: rgba(255,255,255,0.78); text-align: center; transform: rotate(4deg); }
+  .hero .stamp small { display: block; font-weight: 500; font-size: 8.5px; letter-spacing: 0.14em; opacity: 0.6; }
+  .hero h2 { font: 800 29px/1.02 var(--display); letter-spacing: -0.03em; margin: 14px 0 8px; max-width: 11ch; text-wrap: balance; position: relative; }
+  .hero p { margin: 0; font-size: 13.5px; line-height: 1.5; color: rgba(29,33,24,0.78); max-width: 32ch; position: relative; }
+  .steps { padding: 4px 22px 0; }
+  .steps h3 { margin: 12px 0 4px; font: 700 10.5px/1 var(--mono); letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+  .step { display: flex; align-items: center; gap: 10px; padding: 11px 0; border-top: 1px solid var(--line); }
+  .step .check { width: 22px; height: 22px; flex-shrink: 0; border-radius: 50%; border: 1.5px solid #cfcdbf; display: grid; place-items: center; color: #fff; font: 700 11px/1 var(--sans); }
+  .step.done .check { background: var(--leaf); border-color: var(--leaf); }
+  .step.done .check::after { content: '✓'; }
+  .step.done .name { color: var(--muted); text-decoration: line-through; }
+  .step .name { font-size: 13.5px; line-height: 1.3; }
+  .step .meta { margin-left: auto; font: 500 10.5px/1 var(--mono); color: var(--muted); white-space: nowrap; }
+  .start { margin: auto 18px 12px; padding: 15px; border-radius: 999px; background: var(--turmeric); color: var(--ink); text-align: center; font: 700 14.5px/1 var(--display); letter-spacing: 0.01em; border: 0; cursor: pointer; }
+  .start:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 2px; }
+
+  /* Tab bar */
+  .tabbar { margin-top: auto; display: grid; grid-template-columns: repeat(5, 1fr); padding: 10px 10px 26px; border-top: 1px solid var(--line); background: var(--paper); }
+  .detail .tabbar { margin-top: 0; }
+  .tab { display: flex; flex-direction: column; align-items: center; gap: 4px; font: 500 9px/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .tab svg { width: 22px; height: 22px; }
+  .tab.active { color: #b9760d; }
+  .tab.center .fab { width: 44px; height: 44px; margin-top: -18px; border-radius: 50%; background: var(--ink); color: var(--turmeric); display: grid; place-items: center; box-shadow: 0 6px 14px rgba(29,33,24,0.25); }
+
+  /* Objective map */
+  .map { max-width: 1180px; margin: 0 auto; }
+  .map h2 { font: 800 clamp(26px, 4vw, 36px)/1.05 var(--display); letter-spacing: -0.03em; margin: 0 0 6px; text-wrap: balance; }
+  .map > p { color: var(--stage-muted); margin: 0 0 22px; max-width: 65ch; }
+  .rows { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: rgba(238,240,230,0.1); border-radius: 18px; overflow: hidden; }
+  .row { background: var(--soil-2); padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .row .obj { font: 500 10.5px/1 var(--mono); letter-spacing: 0.16em; text-transform: uppercase; color: var(--turmeric); }
+  .row h3 { margin: 0; font: 700 17px/1.2 var(--display); letter-spacing: -0.01em; }
+  .row p { margin: 0; color: var(--stage-muted); font-size: 13.5px; }
+  .row .kpi { margin-top: auto; padding-top: 8px; font: 500 11px/1.4 var(--mono); color: var(--stage-fg); border-top: 1px dashed rgba(238,240,230,0.15); }
+  .note { margin: 18px 0 0; font: 12px/1.6 var(--mono); color: var(--stage-muted); max-width: 90ch; }
+  .note b { color: var(--stage-fg); font-weight: 500; }
+
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z" fill="currentColor"/><path d="M5 19l7-7" stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor"/></symbol>
+  <symbol id="cam" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="duo" viewBox="0 0 24 24"><circle cx="8.5" cy="8" r="3.2" fill="currentColor"/><circle cx="16" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M2.5 19c.6-3.6 3-5.5 6-5.5s5.4 1.9 6 5.5zM14 19c.3-2.4 1.1-4 2.2-4.8 2.8.1 4.6 1.8 5.1 4.8z" fill="currentColor"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v14" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="table" viewBox="0 0 24 24"><ellipse cx="12" cy="9" rx="9" ry="3.5" fill="currentColor"/><path d="M7 12v7M17 12v7M12 12.5V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="flame" viewBox="0 0 24 24"><path d="M12 3c1 4 6 6 6 11a6 6 0 01-12 0c0-3 2-4.5 2.5-7 1.2 1.2 1.8 2.4 1.8 3.6C11.5 8.5 12 6 12 3z" fill="currentColor"/></symbol>
+  <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15z M10 20a2 2 0 004 0" fill="currentColor"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M4 11l8-6 8 6v8h-5v-5H9v5H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="gift" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1.5S10 9 12 9c2 0 6 1 6-1.5S14 5 12 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="me" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 20c1-4 4-6 7.5-6s6.5 2 7.5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="scan" viewBox="0 0 24 24"><path d="M4 9V5h4M16 5h4v4M20 15v4h-4M8 19H4v-4M4 12h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="stage-bar" data-od-id="stage-bar">
+  <span>Hi-fi prototype · iPhone</span>
+  <span class="word">roots<i>.</i>quest</span>
+  <span>Roots Bangsar · 3 screens</span>
+</div>
+
+<div class="phones" data-od-id="stage">
+
+  <!-- Phone 1: cover -->
+  <div class="phone" data-od-id="phone-cover">
+    <div class="screen cover">
+      <div class="status" data-od-id="cover-status"><span>7:42</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
+      <div class="body" data-od-id="cover-body">
+        <span class="eyebrow"><span class="dot"></span>HI-FI PROTOTYPE · IPHONE</span>
+        <h1>Every visit <em>grows</em> something.</h1>
+        <p class="lede">Roots Quest turns dinner in Bangsar into a garden you grow. Eat, share and bring friends to earn seeds, then trade them for dishes, jars and a table for four.</p>
+        <p class="tip">Tap a quest on the next screen to open it. <b>Staff scan</b> your QR at the table, so seeds land before the bill does.</p>
+        <div class="seedrow" aria-label="Seed card: 2 of 10 seeds already filled">
+          <span class="on"><svg><use href="#leaf" color="#fff"/></svg></span><span class="on"><svg><use href="#leaf" color="#fff"/></svg></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="seedcap">Welcome gift: 2 seeds already on your card. 8 visits to a free mains.</div>
+      </div>
+      <div class="peek" aria-hidden="true"><div></div><div></div><div></div></div>
+    </div>
+  </div>
+
+  <!-- Phone 2: today's quests -->
+  <div class="phone" data-od-id="phone-today">
+    <div class="screen">
+      <div class="status"><span>7:42</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
+      <div class="head" data-od-id="today-head">
+        <div><div class="hi">Selamat petang</div><h2>Aisyah, table 7</h2></div>
+        <div class="streak" title="3-week visit streak"><svg width="13" height="13"><use href="#flame"/></svg>3 WK</div>
+      </div>
+      <div class="ribbon" data-od-id="level-ribbon">
+        <div class="lv">L4</div>
+        <div><div class="label">Level 4 of 6</div><div class="name">Sapling</div></div>
+        <div class="xp">1,240 / 2,000<br>seeds</div>
+        <div class="bar"><span></span></div>
+      </div>
+      <div class="sub">6 quests open tonight · earn up to <span class="pill">+490 seeds</span></div>
+      <div class="quests" data-od-id="quests" role="group" aria-label="Tonight's quests"></div>
+      <nav class="tabbar" data-od-id="tabbar-today" aria-label="App tabs">
+        <div class="tab active"><svg><use href="#home"/></svg>Today</div>
+        <div class="tab"><svg><use href="#book"/></svg>Passport</div>
+        <div class="tab center"><div class="fab"><svg width="22" height="22"><use href="#scan"/></svg></div></div>
+        <div class="tab"><svg><use href="#gift"/></svg>Rewards</div>
+        <div class="tab"><svg><use href="#me"/></svg>Me</div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Phone 3: quest detail -->
+  <div class="phone" data-od-id="phone-detail">
+    <div class="screen detail">
+      <div class="status"><span>7:43</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
+      <div class="topbar"><span class="back" aria-hidden="true">←</span><span id="d-count">QUEST</span></div>
+      <div class="hero" id="d-hero" data-od-id="detail-hero">
+        <span class="stamp"><small>REWARD</small><span id="d-xp"></span></span>
+        <span class="badge" id="d-badge"></span>
+        <h2 id="d-title"></h2>
+        <p id="d-body"></p>
+      </div>
+      <div class="steps" data-od-id="detail-steps">
+        <h3>Steps</h3>
+        <div id="d-steps"></div>
+      </div>
+      <button class="start" id="d-cta" type="button"></button>
+      <nav class="tabbar" aria-label="App tabs">
+        <div class="tab active"><svg><use href="#home"/></svg>Today</div>
+        <div class="tab"><svg><use href="#book"/></svg>Passport</div>
+        <div class="tab center"><div class="fab"><svg width="22" height="22"><use href="#scan"/></svg></div></div>
+        <div class="tab"><svg><use href="#gift"/></svg>Rewards</div>
+        <div class="tab"><svg><use href="#me"/></svg>Me</div>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<section class="map" data-od-id="objective-map">
+  <h2>Seven goals, one quest log</h2>
+  <p>Each quest on the Today screen is there for a business reason. This is what each one is for, and the number to watch in the first 90 days.</p>
+  <div class="rows">
+    <div class="row"><span class="obj">Positive reviews</span><h3>Say it out loud</h3><p>Prompt fires after the guest rates the meal 4–5 in-app, while they're still at the table. Lower ratings go privately to the manager so you can fix it first.</p><div class="kpi">Google reviews / month · average rating</div></div>
+    <div class="row"><span class="obj">Social engagement</span><h3>Plate shot</h3><p>Story or post tagging @roots with #RootsQuest. Best shot each month goes on the wall by the counter and on the Roots grid.</p><div class="kpi">Tagged posts / week · story reach</div></div>
+    <div class="row"><span class="obj">New customers</span><h3>Bring a Meat-Eater</h3><p>Invite a first-timer. Both of you get seeds when staff scan them in. A plant-based place grows fastest through sceptics who leave surprised.</p><div class="kpi">First visits from referrals · referral → 2nd visit rate</div></div>
+    <div class="row"><span class="obj">Loyalty</span><h3>Seed card and levels</h3><p>10-seed card starting at 2, then six levels from Seed to Old Root. Levels are earned by visits, never taken back.</p><div class="kpi">Members reaching 4 visits in 60 days</div></div>
+    <div class="row"><span class="obj">Stickiness</span><h3>Streak + Passport</h3><p>A weekly streak and a 12-dish Signature Passport give a reason to come back and to order something new each time.</p><div class="kpi">Visit frequency · days between visits</div></div>
+    <div class="row"><span class="obj">Revenue</span><h3>Table Quest</h3><p>The whole table unlocks treats together at RM150, RM300 and RM500. Pushes drinks, desserts and jars to take home.</p><div class="kpi">Average bill · items per cover</div></div>
+    <div class="row"><span class="obj">Exposure</span><h3>Shareable moments</h3><p>Level-up cards, passport completion and the monthly wall feature are designed to be screenshotted and shared.</p><div class="kpi">Profile visits · new followers · branded searches</div></div>
+  </div>
+  <p class="note"><b>Rule for reviews:</b> seeds are given for posting a review, whatever the stars. Google's policy bans rewarding only positive reviews, and accounts that do it can lose reviews. More good reviews come from asking happy guests at the right moment, not from paying for stars.</p>
+</section>
+
+<script>
+  const Q = [
+    { id: 'friend', goal: 'New guests', icon: 'duo', title: 'Bring a Meat-Eater', meta: 'First-timer friend, both earn', xp: 120,
+      badge: 'Social · New guests', h: 'Convert one sceptic tonight.', body: 'Bring a friend who has never eaten at Roots. When staff scan them in, you both get seeds, and they start with 2 seeds on their own card.',
+      steps: [['Send your invite link', '+0', true], ['Friend checks in at the table', '+60', false], ['Each orders a Signature dish', '+40', false], ['Duo photo tagged @roots', '+20', false]], cta: 'Send invite' },
+    { id: 'review', goal: 'Reviews', icon: 'star', title: 'Say it out loud', meta: 'Honest Google review', xp: 80,
+      badge: 'Reviews', h: 'Tell Bangsar what you ate.', body: 'Liked tonight? Leave an honest Google review while it\'s fresh. Seeds land when the review posts, whatever stars you give.',
+      steps: [['Rate tonight\'s meal in the app', '+10', true], ['Write your Google review', '+60', false], ['Add a photo of your plate', '+10', false]], cta: 'Open Google review' },
+    { id: 'snap', goal: 'Social', icon: 'cam', title: 'Plate shot', meta: 'Story tagged #RootsQuest', xp: 50,
+      badge: 'Social · Exposure', h: 'Make the plate famous.', body: 'Post a story or reel of your dish and tag @roots with #RootsQuest. The best shot each month goes up on the wall by the counter.',
+      steps: [['Shoot your dish in good light', '+0', true], ['Post and tag @roots', '+40', false], ['Use #RootsQuest', '+10', false]], cta: 'Open camera' },
+    { id: 'pass', goal: 'Stickiness', icon: 'book', title: 'Passport stamp', meta: '5 of 12 Signatures tried', xp: 60,
+      badge: 'Passport · 5 / 12', h: 'Try one dish you haven\'t yet.', body: 'Twelve Signature dishes, one stamp each. Finish all twelve and your name goes on the Passport board, plus a dinner for two on us.',
+      steps: [['Pick an unstamped Signature', '+0', true], ['Order it tonight', '+50', false], ['Rate it in the app', '+10', false]], cta: 'See the 7 left' },
+    { id: 'table', goal: 'Revenue', icon: 'table', title: 'Table Quest', meta: 'RM112 of RM150 together', xp: 120,
+      badge: 'Group · Table 7', h: 'Unlock dessert for the table.', body: 'Your whole table\'s bill counts together. Reach RM150 for a free dessert to share, RM300 for a round of kombucha, RM500 for a jar each to take home.',
+      steps: [['Table joined (4 guests)', '+20', true], ['Reach RM150 · dessert', '+30', false], ['Reach RM300 · kombucha', '+30', false], ['Reach RM500 · jars', '+40', false]], cta: 'Show table progress' },
+    { id: 'streak', goal: 'Loyalty', icon: 'flame', title: 'Keep the streak', meta: 'Week 4 of 4 · ends Sun', xp: 60,
+      badge: 'Streak · 3 weeks', h: 'One more week to bloom.', body: 'You\'ve visited three weeks running. Come in any day before Sunday to hit four and unlock a Bloom badge and double seeds next visit.',
+      steps: [['Week 1 visit', '+10', true], ['Week 2 visit', '+10', true], ['Week 3 visit', '+10', true], ['Week 4 visit', '+30', false]], cta: 'Book a table' }
+  ];
+  const grid = document.querySelector('[data-od-id="quests"]');
+  const $ = id => document.getElementById(id);
+
+  grid.innerHTML = Q.map(q => `
+    <button class="q" type="button" data-id="${q.id}" aria-pressed="false" style="background:var(--t-${q.id})">
+      <span class="glyph" style="background:var(--g-${q.id})"><svg width="16" height="16"><use href="#${q.icon}"/></svg></span>
+      <span class="title">${q.title}</span>
+      <span class="meta">${q.meta}</span>
+      <span class="goal">${q.goal}</span>
+      <span class="xp">+${q.xp}</span>
+    </button>`).join('');
+
+  function open(id) {
+    const i = Q.findIndex(q => q.id === id), q = Q[i];
+    grid.querySelectorAll('.q').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id));
+    $('d-count').textContent = `QUEST · ${String(i + 1).padStart(2, '0')} / ${String(Q.length).padStart(2, '0')}`;
+    $('d-hero').style.background = `linear-gradient(160deg, var(--t-${id}) 0%, color-mix(in srgb, var(--g-${id}) 55%, var(--t-${id})) 100%)`;
+    $('d-xp').textContent = `+${q.xp} SEEDS`;
+    $('d-badge').textContent = q.badge;
+    $('d-title').textContent = q.h;
+    $('d-body').textContent = q.body;
+    $('d-steps').innerHTML = q.steps.map(([n, x, d]) =>
+      `<div class="step${d ? ' done' : ''}"><div class="check"></div><div class="name">${n}</div><div class="meta">${x}</div></div>`).join('');
+    $('d-cta').textContent = q.cta;
+  }
+  grid.addEventListener('click', e => { const b = e.target.closest('.q'); if (b) open(b.dataset.id); });
+  open('friend');
+</script>
+</body>
+</html>
