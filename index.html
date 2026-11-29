@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Eat, share and bring friends to earn seeds at Roots Bangsar.">
+<meta name="description" content="Earn seeds for eating well, sharing and bringing friends at Roots Bangsar, and grow a shared green goal.">
 <meta property="og:title" content="Roots Quest">
-<meta property="og:description" content="Every visit grows something. Eat, share and bring friends to earn seeds at Roots Bangsar.">
+<meta property="og:description" content="Every visit grows something. Earn seeds at Roots Bangsar and help plant 1,000 trees.">
 <meta property="og:type" content="website">
 <title>Roots Quest</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,12 +66,40 @@
   .cover .body { flex: 1; padding: 34px 26px 0; display: flex; flex-direction: column; min-height: 0; }
   .eyebrow { display: inline-flex; align-items: center; gap: 7px; align-self: flex-start; font: 500 10px/1 var(--mono); letter-spacing: 0.18em; color: rgba(243,241,230,0.65); padding: 7px 10px; border: 1px solid rgba(243,241,230,0.22); border-radius: 999px; margin-bottom: 24px; }
   .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--turmeric); }
-  .cover h1 { font: 800 50px/0.98 var(--display); letter-spacing: -0.035em; margin: 0 0 16px; text-wrap: balance; }
+  .cover h1 { font: 800 44px/0.98 var(--display); letter-spacing: -0.035em; margin: 0 0 16px; text-wrap: balance; }
   .cover h1 em { font-style: normal; color: var(--turmeric); }
   .cover .lede { color: rgba(243,241,230,0.68); font-size: 14.5px; line-height: 1.55; margin: 0 0 16px; }
   .cover .tip { font: 11px/1.55 var(--mono); color: rgba(243,241,230,0.45); border-top: 1px dashed rgba(243,241,230,0.2); padding-top: 12px; margin: 0; }
   .cover .tip b { color: rgba(243,241,230,0.8); font-weight: 500; }
-  .seedrow { display: flex; gap: 6px; margin: 18px 0 0; }
+  .goal-card { margin: 0 0 14px; padding: 12px 14px; border-radius: 16px; background: rgba(127,174,90,0.14); border: 1px solid rgba(127,174,90,0.32); }
+  .goal-card .gl { font: 500 10px/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: rgba(243,241,230,0.6); }
+  .goal-card .gn { font: 800 26px/1.1 var(--display); margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .goal-card .gn small { font: 500 12px/1 var(--sans); color: rgba(243,241,230,0.6); }
+  .gbar { height: 6px; border-radius: 999px; background: rgba(243,241,230,0.12); margin: 8px 0; overflow: hidden; }
+  .gbar span { display: block; height: 100%; background: var(--leaf); border-radius: inherit; }
+  .goal-card .gs { font-size: 11.5px; line-height: 1.4; color: rgba(243,241,230,0.62); }
+  .cover .lede { margin-bottom: 14px; }
+  .seedrow { display: flex; gap: 6px; margin: 14px 0 0; }
+
+  /* Phone 2: taste profile */
+  .tscroll { flex: 1; min-height: 0; overflow-y: auto; padding: 4px 20px 14px; }
+  .th { font: 800 24px/1.05 var(--display); letter-spacing: -0.03em; margin: 6px 0 4px; text-wrap: balance; }
+  .tsub { font-size: 12.5px; line-height: 1.45; color: var(--muted); margin: 0; }
+  .tq { border: 0; padding: 0; margin: 12px 0 0; min-width: 0; }
+  .tq legend { padding: 0; margin-bottom: 7px; font: 700 10px/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { border: 1.5px solid var(--line); background: #fff; color: var(--ink); font: 500 12px/1 var(--sans); padding: 7px 10px; border-radius: 999px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: #f3f1e6; border-color: var(--ink); }
+  .chip:focus-visible { outline: 2px solid var(--turmeric); outline-offset: 2px; }
+  .picks { margin-top: 14px; padding: 12px; border-radius: 18px; background: linear-gradient(160deg, #eaf3e0, #fff2d9); }
+  .ph { display: flex; justify-content: space-between; align-items: center; font: 700 14px/1 var(--display); }
+  .ai { font: 700 9.5px/1 var(--mono); letter-spacing: 0.12em; padding: 5px 7px; border-radius: 999px; background: var(--ink); color: var(--turmeric); }
+  #picks { list-style: none; margin: 9px 0 0; padding: 0; display: grid; gap: 6px; }
+  .pick { display: grid; grid-template-columns: 1fr auto; gap: 3px 8px; background: #fff; border-radius: 12px; padding: 9px 10px; }
+  .pick b { font: 700 13px/1.25 var(--sans); }
+  .pick .m { font: 700 11px/1 var(--mono); color: #3f6e24; align-self: center; font-variant-numeric: tabular-nums; }
+  .pick .why { grid-column: 1 / -1; font-size: 11px; line-height: 1.35; color: var(--muted); }
+  .hidden-note { margin: 8px 2px 0; font: 10.5px/1.4 var(--mono); color: #8a4b12; }
   .seedrow span { flex: 1; aspect-ratio: 1; max-width: 100%; border-radius: 50%; border: 1.5px dashed rgba(243,241,230,0.3); display: grid; place-items: center; }
   .seedrow span.on { border: none; background: var(--leaf); }
   .seedrow span.on svg { width: 60%; height: 60%; }
@@ -178,7 +206,7 @@
 <div class="stage-bar" data-od-id="stage-bar">
   <span>Hi-fi prototype · iPhone</span>
   <span class="word">roots<i>.</i>quest</span>
-  <span>Roots Bangsar · 3 screens</span>
+  <span>Roots Bangsar · 4 screens</span>
 </div>
 
 <div class="phones" data-od-id="stage">
@@ -190,8 +218,14 @@
       <div class="body" data-od-id="cover-body">
         <span class="eyebrow"><span class="dot"></span>HI-FI PROTOTYPE · IPHONE</span>
         <h1>Every visit <em>grows</em> something.</h1>
-        <p class="lede">Roots Quest turns dinner in Bangsar into a garden you grow. Eat, share and bring friends to earn seeds, then trade them for dishes, jars and a table for four.</p>
-        <p class="tip">Tap a quest on the next screen to open it. <b>Staff scan</b> your QR at the table, so seeds land before the bill does.</p>
+        <p class="lede">Roots Quest rewards the small choices that add up for the planet. Eat well, share and bring friends to earn seeds, then trade them for dishes, drinks and jars.</p>
+        <div class="goal-card" data-od-id="green-goal">
+          <div class="gl">Bangsar green goal · 2026</div>
+          <div class="gn">642 <small>of 1,000 trees planted</small></div>
+          <div class="gbar"><span style="width:64%"></span></div>
+          <div class="gs">Every 500 seeds guests earn, Roots plants one tree with a local partner.</div>
+        </div>
+        <p class="tip">Start with your <b>taste profile</b>. Staff scan your QR at the table, so seeds land before the bill does.</p>
         <div class="seedrow" aria-label="Seed card: 2 of 10 seeds already filled">
           <span class="on"><svg><use href="#leaf" color="#fff"/></svg></span><span class="on"><svg><use href="#leaf" color="#fff"/></svg></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
         </div>
@@ -201,7 +235,36 @@
     </div>
   </div>
 
-  <!-- Phone 2: today's quests -->
+  <!-- Phone 2: taste profile + picks -->
+  <div class="phone" data-od-id="phone-taste">
+    <div class="screen">
+      <div class="status"><span>7:40</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
+      <div class="topbar"><span class="back" aria-hidden="true">←</span><span>TASTE PROFILE · +40 SEEDS</span></div>
+      <div class="tscroll" data-od-id="taste-form">
+        <h2 class="th">How do you like to eat?</h2>
+        <p class="tsub">A few taps. We use it to pick dishes for you and to tell staff about allergies.</p>
+        <fieldset class="tq"><legend>Usually I eat</legend><div class="chips" data-key="diet"></div></fieldset>
+        <fieldset class="tq"><legend>Please avoid</legend><div class="chips" data-key="avoid"></div></fieldset>
+        <fieldset class="tq"><legend>Favourite cuisines</legend><div class="chips" data-key="cuisine"></div></fieldset>
+        <fieldset class="tq"><legend>Tastes I love</legend><div class="chips" data-key="taste"></div></fieldset>
+        <fieldset class="tq"><legend>Spice level</legend><div class="chips" data-key="spice"></div></fieldset>
+        <div class="picks" data-od-id="taste-picks" aria-live="polite">
+          <div class="ph"><span>Picked for you tonight</span><span class="ai">TASTE AI</span></div>
+          <ol id="picks"></ol>
+          <p class="hidden-note" id="hidden-note"></p>
+        </div>
+      </div>
+      <nav class="tabbar" aria-label="App tabs">
+        <div class="tab"><svg><use href="#home"/></svg>Today</div>
+        <div class="tab"><svg><use href="#book"/></svg>Passport</div>
+        <div class="tab center"><div class="fab"><svg width="22" height="22"><use href="#scan"/></svg></div></div>
+        <div class="tab"><svg><use href="#gift"/></svg>Rewards</div>
+        <div class="tab active"><svg><use href="#me"/></svg>Me</div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Phone 3: today's quests -->
   <div class="phone" data-od-id="phone-today">
     <div class="screen">
       <div class="status"><span>7:42</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
@@ -260,19 +323,20 @@
   <div class="rows">
     <div class="row"><span class="obj">Positive reviews</span><h3>Say it out loud</h3><p>Prompt fires after the guest rates the meal 4–5 in-app, while they're still at the table. Lower ratings go privately to the manager so you can fix it first.</p><div class="kpi">Google reviews / month · average rating</div></div>
     <div class="row"><span class="obj">Social engagement</span><h3>Plate shot</h3><p>Story or post tagging @roots with #RootsQuest. Best shot each month goes on the wall by the counter and on the Roots grid.</p><div class="kpi">Tagged posts / week · story reach</div></div>
-    <div class="row"><span class="obj">New customers</span><h3>Bring a Meat-Eater</h3><p>Invite a first-timer. Both of you get seeds when staff scan them in. A plant-based place grows fastest through sceptics who leave surprised.</p><div class="kpi">First visits from referrals · referral → 2nd visit rate</div></div>
+    <div class="row"><span class="obj">New customers</span><h3>Bring a first-timer</h3><p>Invite a friend who hasn't been. Both of you get seeds when staff scan them in, and their first visit counts toward the green goal.</p><div class="kpi">First visits from referrals · referral → 2nd visit rate</div></div>
     <div class="row"><span class="obj">Loyalty</span><h3>Seed card and levels</h3><p>10-seed card starting at 2, then six levels from Seed to Old Root. Levels are earned by visits, never taken back.</p><div class="kpi">Members reaching 4 visits in 60 days</div></div>
-    <div class="row"><span class="obj">Stickiness</span><h3>Streak + Passport</h3><p>A weekly streak and a 12-dish Signature Passport give a reason to come back and to order something new each time.</p><div class="kpi">Visit frequency · days between visits</div></div>
+    <div class="row"><span class="obj">Stickiness</span><h3>Taste profile + picks</h3><p>Guests share their diet, allergies, favourite cuisines and tastes. Taste AI ranks the menu for them and nudges them toward dishes they haven't tried yet, which fills the 12-dish Passport and the weekly streak.</p><div class="kpi">Profiles completed · orders from picks · visit frequency</div></div>
     <div class="row"><span class="obj">Revenue</span><h3>Table Quest</h3><p>The whole table unlocks treats together at RM150, RM300 and RM500. Pushes drinks, desserts and jars to take home.</p><div class="kpi">Average bill · items per cover</div></div>
-    <div class="row"><span class="obj">Exposure</span><h3>Shareable moments</h3><p>Level-up cards, passport completion and the monthly wall feature are designed to be screenshotted and shared.</p><div class="kpi">Profile visits · new followers · branded searches</div></div>
+    <div class="row"><span class="obj">Exposure</span><h3>Shared green goal</h3><p>Every guest's seeds count toward one public tree target. Milestones, level-ups and the monthly wall feature are made to be screenshotted and shared.</p><div class="kpi">Profile visits · new followers · branded searches</div></div>
   </div>
+  <p class="note"><b>Green goal:</b> only show a tree count Roots actually funds through a named planting partner, with receipts. A made-up number counts as greenwashing and will hurt reviews.</p>
   <p class="note"><b>Rule for reviews:</b> seeds are given for posting a review, whatever the stars. Google's policy bans rewarding only positive reviews, and accounts that do it can lose reviews. More good reviews come from asking happy guests at the right moment, not from paying for stars.</p>
 </section>
 
 <script>
   const Q = [
-    { id: 'friend', goal: 'New guests', icon: 'duo', title: 'Bring a Meat-Eater', meta: 'First-timer friend, both earn', xp: 120,
-      badge: 'Social · New guests', h: 'Convert one sceptic tonight.', body: 'Bring a friend who has never eaten at Roots. When staff scan them in, you both get seeds, and they start with 2 seeds on their own card.',
+    { id: 'friend', goal: 'New guests', icon: 'duo', title: 'Bring a first-timer', meta: 'New friend, you both earn', xp: 120,
+      badge: 'Social · New guests', h: 'Bring someone new tonight.', body: 'Invite a friend who hasn\'t eaten at Roots yet. When staff scan them in, you both get seeds, they start with 2 on their own card, and the visit counts toward the green goal.',
       steps: [['Send your invite link', '+0', true], ['Friend checks in at the table', '+60', false], ['Each orders a Signature dish', '+40', false], ['Duo photo tagged @roots', '+20', false]], cta: 'Send invite' },
     { id: 'review', goal: 'Reviews', icon: 'star', title: 'Say it out loud', meta: 'Honest Google review', xp: 80,
       badge: 'Reviews', h: 'Tell Bangsar what you ate.', body: 'Liked tonight? Leave an honest Google review while it\'s fresh. Seeds land when the review posts, whatever stars you give.',
@@ -317,6 +381,69 @@
   }
   grid.addEventListener('click', e => { const b = e.target.closest('.q'); if (b) open(b.dataset.id); });
   open('friend');
+
+  /* Taste profile: answers drive a simple scoring model that ranks the menu.
+     shortcut: sample menu and rules in the page; real version reads the POS menu and learns from order history. */
+  const OPTS = {
+    diet:    { single: true, list: [['all','Everything'],['mostly','Mostly plants'],['veg','Vegetarian'],['vegan','Vegan']] },
+    avoid:   { list: [['nuts','Nuts'],['gluten','Gluten'],['soy','Soy'],['onion','Onion & garlic'],['alcohol','Alcohol (halal)']] },
+    cuisine: { list: ['Malaysian','Japanese','Korean','Thai','Italian','Middle Eastern','Mexican'].map(c => [c, c]) },
+    taste:   { list: [['spicy','Spicy'],['savoury','Savoury'],['sweet','Sweet'],['tangy','Tangy'],['rich','Rich'],['fresh','Fresh']] },
+    spice:   { single: true, list: [['0','None'],['1','Mild'],['2','Medium'],['3','Hot']] }
+  };
+  const prefs = { diet: ['all'], avoid: ['nuts'], cuisine: ['Malaysian','Korean'], taste: ['spicy','rich'], spice: ['2'] }; // example answers
+  const MENU = [ // sample menu, replace with Roots' real dishes
+    { n: 'Jackfruit rendang rice',       c: 'Malaysian',      t: ['spicy','rich'],          s: 2, a: [],                tried: true },
+    { n: 'Curry laksa noodle bowl',      c: 'Malaysian',      t: ['spicy','tangy','rich'],  s: 3, a: ['soy','gluten'] },
+    { n: 'Satay skewers, peanut sauce',  c: 'Malaysian',      t: ['sweet','savoury'],       s: 1, a: ['nuts','soy'],    tried: true },
+    { n: 'Miso-glazed aubergine don',    c: 'Japanese',       t: ['savoury','sweet'],       s: 0, a: ['soy','gluten'] },
+    { n: 'Gochujang tofu bowl',          c: 'Korean',         t: ['spicy','sweet','rich'],  s: 2, a: ['soy','gluten'] },
+    { n: 'Tom yum mushroom soup',        c: 'Thai',           t: ['tangy','spicy','fresh'], s: 3, a: ['onion'] },
+    { n: 'Truffle mushroom linguine',    c: 'Italian',        t: ['rich','savoury'],        s: 0, a: ['gluten','onion'], tried: true },
+    { n: 'Falafel mezze plate',          c: 'Middle Eastern', t: ['fresh','savoury'],       s: 1, a: ['onion'] },
+    { n: 'Smoky black bean tacos',       c: 'Mexican',        t: ['savoury','fresh','spicy'], s: 1, a: ['onion'] },
+    { n: 'Pandan coconut panna cotta',   c: 'Dessert',        t: ['sweet','fresh'],         s: 0, a: [] },
+    { n: 'House kombucha',               c: 'Drinks',         t: ['tangy','fresh'],         s: 0, a: ['alcohol'] }
+  ];
+
+  function rank(p) {
+    const spice = +p.spice[0], shown = [], hidden = [];
+    for (const d of MENU) {
+      if (d.a.some(x => p.avoid.includes(x))) { hidden.push(d); continue; }
+      let score = 0; const why = [];
+      if (p.cuisine.includes(d.c)) { score += 3; why.push(`${d.c}, a favourite`); }
+      const hits = d.t.filter(x => p.taste.includes(x));
+      if (hits.length) { score += 1.5 * hits.length; why.push(`${hits.join(' & ')} like you like`); }
+      score -= 1.2 * Math.abs(d.s - spice);
+      if (d.s === spice && spice > 0) why.push('right at your spice level');
+      if (p.diet[0] === 'all' && d.t.includes('rich')) { score += 1; why.push('hearty enough for meat lovers'); }
+      if (!d.tried) { score += 1; why.push('new on your Passport, +60 seeds'); }
+      shown.push({ d, score, why, pct: Math.max(5, Math.min(98, Math.round(score / 9 * 100))) });
+    }
+    shown.sort((x, y) => y.score - x.score);
+    return { top: shown.slice(0, 3), hidden };
+  }
+
+  function renderPicks() {
+    const { top, hidden } = rank(prefs);
+    $('picks').innerHTML = top.map(({ d, why, pct }) =>
+      `<li class="pick"><b>${d.n}</b><span class="m">${pct}%</span><span class="why">${why.slice(0, 2).join(' · ') || 'A good place to start'}</span></li>`).join('');
+    $('hidden-note').textContent = hidden.length ? `Hiding ${hidden.length} dish${hidden.length > 1 ? 'es' : ''} that ${hidden.length > 1 ? 'contain' : 'contains'} what you avoid.` : '';
+  }
+
+  document.querySelectorAll('.chips[data-key]').forEach(box => {
+    const key = box.dataset.key, o = OPTS[key];
+    box.innerHTML = o.list.map(([v, l]) => `<button type="button" class="chip" data-v="${v}" aria-pressed="${prefs[key].includes(v)}">${l}</button>`).join('');
+    box.addEventListener('click', e => {
+      const b = e.target.closest('.chip'); if (!b) return;
+      const v = b.dataset.v, cur = prefs[key];
+      prefs[key] = o.single ? [v] : cur.includes(v) ? cur.filter(x => x !== v) : [...cur, v];
+      box.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', prefs[key].includes(c.dataset.v)));
+      renderPicks();
+    });
+  });
+  renderPicks();
+  console.assert(!rank(prefs).top.some(r => r.d.a.includes('nuts')), 'allergen filter failed');
 </script>
 </body>
 </html>
