@@ -223,6 +223,17 @@
   .sheet .code { font: 700 20px/1 var(--mono); letter-spacing: 0.12em; }
   .sheet .start { margin: 16px 0 0; width: 100%; }
   .empty { font: 12px/1.5 var(--mono); color: var(--muted); padding: 20px 8px; text-align: center; }
+  .plats { display: grid; gap: 7px; margin: 14px 0 0; text-align: left; }
+  .plat { all: unset; box-sizing: border-box; cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border-radius: 14px; background: #fff; border: 1.5px solid var(--line); font: 600 13.5px/1.2 var(--sans); color: var(--ink); }
+  .plat span { font: 500 11px/1 var(--mono); color: var(--muted); }
+  .plat:focus-visible { outline: 2px solid var(--turmeric); outline-offset: 2px; }
+  .tlist { list-style: none; margin: 12px 0 0; padding: 0; text-align: left; display: grid; gap: 6px; }
+  .tlist li { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; font-size: 13px; display: flex; justify-content: space-between; gap: 8px; }
+  .tlist li span { font: 500 10.5px/1.3 var(--mono); color: var(--muted); white-space: nowrap; }
+  .tier { margin: 14px 0 4px; text-align: left; }
+  .tier .tb { height: 10px; border-radius: 999px; background: var(--line); overflow: hidden; margin: 6px 0 10px; }
+  .tier .tb span { display: block; height: 100%; background: linear-gradient(90deg, var(--leaf), var(--turmeric)); }
+  .phone .toast { position: absolute; left: 24px; right: 24px; bottom: 110px; z-index: 7; background: var(--ink); color: #f3f1e6; font: 600 12.5px/1.4 var(--sans); padding: 11px 14px; border-radius: 14px; text-align: center; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
   .linkbtn { all: unset; cursor: pointer; display: block; margin: 6px auto 0; font: 500 11px/1 var(--mono); color: var(--muted); text-decoration: underline; }
   .linkbtn:focus-visible { outline: 2px solid var(--turmeric); outline-offset: 2px; }
 
@@ -497,15 +508,15 @@
     { id: 'friend', goal: 'New guests', icon: 'duo', title: 'Bring a first-timer', meta: 'New friend, you both earn', xp: 120,
       badge: 'Social · New guests', h: 'Bring someone new tonight.', body: 'Invite a friend who hasn\'t eaten at Roots yet. When staff scan them in, you both get seeds, they start with 2 on their own card, and the visit counts toward the green goal.',
       steps: [['Send your invite link', '+0', true], ['Friend checks in at the table', '+60', false], ['Each orders a Signature dish', '+40', false], ['Duo photo tagged @roots', '+20', false]], cta: 'Send invite' },
-    { id: 'review', goal: 'Reviews', icon: 'star', title: 'Say it out loud', meta: 'Honest Google review', xp: 80,
-      badge: 'Reviews', h: 'Tell Bangsar what you ate.', body: 'Liked tonight? Leave an honest Google review while it\'s fresh. Seeds land when the review posts, whatever stars you give.',
-      steps: [['Rate tonight\'s meal in the app', '+10', true], ['Write your Google review', '+60', false], ['Add a photo of your plate', '+10', false]], cta: 'Open Google review' },
-    { id: 'snap', goal: 'Social', icon: 'cam', title: 'Plate shot', meta: 'Story tagged #RootsQuest', xp: 50,
-      badge: 'Social · Exposure', h: 'Make the plate famous.', body: 'Post a story or reel of your dish and tag @roots with #RootsQuest. The best shot each month goes up on the wall by the counter.',
-      steps: [['Shoot your dish in good light', '+0', true], ['Post and tag @roots', '+40', false], ['Use #RootsQuest', '+10', false]], cta: 'Open camera' },
+    { id: 'review', goal: 'Reviews', icon: 'star', title: 'Say it out loud', meta: 'Honest review, any platform', xp: 80,
+      badge: 'Reviews', h: 'Tell everyone what you ate.', body: 'Liked tonight? Leave an honest review on Google, Xiaohongshu, Instagram, Facebook or TripAdvisor while it\'s fresh. Seeds land once staff see it, whatever stars you give.',
+      steps: [['Rate tonight\'s meal in the app', '+10', true], ['Write your review, any platform', '+60', false], ['Add a photo of your plate', '+10', false]], cta: 'Choose where to review' },
+    { id: 'snap', goal: 'Social', icon: 'cam', title: 'Plate shot', meta: 'Post tagged #RootsQuest', xp: 50,
+      badge: 'Social · Exposure', h: 'Make the plate famous.', body: 'Post your dish on Instagram, Xiaohongshu, TikTok or Facebook, tag @roots and use #RootsQuest. The best shot each month goes up on the wall by the counter.',
+      steps: [['Shoot your dish in good light', '+0', true], ['Post and tag @roots', '+40', false], ['Use #RootsQuest', '+10', false]], cta: 'Post my plate shot' },
     { id: 'pass', goal: 'Stickiness', icon: 'book', title: 'Passport stamp', meta: '5 of 12 Signatures tried', xp: 60,
       badge: 'Passport · 5 / 12', h: 'Try one dish you haven\'t yet.', body: 'Twelve Signature dishes, one stamp each. Finish all twelve and your name goes on the Passport board, plus a dinner for two on us.',
-      steps: [['Pick an unstamped Signature', '+0', true], ['Order it tonight', '+50', false], ['Rate it in the app', '+10', false]], cta: 'See the 7 left' },
+      steps: [['Pick an unstamped Signature', '+0', true], ['Order it tonight', '+50', false], ['Rate it in the app', '+10', false]], cta: 'See Signatures to try' },
     { id: 'table', goal: 'Revenue', icon: 'table', title: 'Table Quest', meta: 'RM112 of RM150 together', xp: 120,
       badge: 'Group · Table 7', h: 'Unlock dessert for the table.', body: 'Your whole table\'s bill counts together. Reach RM150 for a free dessert to share, RM300 for a round of kombucha, RM500 for a jar each to take home.',
       steps: [['Table joined (4 guests)', '+20', true], ['Reach RM150 · dessert', '+30', false], ['Reach RM300 · kombucha', '+30', false], ['Reach RM500 · jars', '+40', false]], cta: 'Show table progress' },
@@ -525,7 +536,7 @@
       <span class="xp">+${q.xp}</span>
     </button>`).join('');
 
-  function open(id) {
+  function openQuest(id) {
     const i = Q.findIndex(q => q.id === id), q = Q[i];
     grid.querySelectorAll('.q').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id));
     $('d-count').textContent = `QUEST · ${String(i + 1).padStart(2, '0')} / ${String(Q.length).padStart(2, '0')}`;
@@ -537,9 +548,10 @@
     $('d-steps').innerHTML = q.steps.map(([n, x, d]) =>
       `<div class="step${d ? ' done' : ''}"><div class="check"></div><div class="name">${n}</div><div class="meta">${x}</div></div>`).join('');
     $('d-cta').textContent = q.cta;
+    $('d-cta').dataset.q = id;
   }
-  grid.addEventListener('click', e => { const b = e.target.closest('.q'); if (b) open(b.dataset.id); });
-  open('friend');
+  grid.addEventListener('click', e => { const b = e.target.closest('.q'); if (b) openQuest(b.dataset.id); });
+  openQuest('friend');
 
   /* Taste profile: answers drive a simple scoring model that ranks the menu.
      shortcut: sample menu and rules in the page; real version reads the POS menu and learns from order history. */
@@ -649,7 +661,7 @@
       `<div class="hublabel"><span>All rewards</span><span>${rs.length}</span></div>` + rs.filter(r => r !== best).map(r => rewardRow(r)).join('');
     const act = [...ME.local, ...ME.activity].slice(0, 8);
     if (act.length) $('rewards').innerHTML += `<div class="hublabel"><span>Recent activity</span></div>` + act.map(a =>
-      `<div class="act"><span>${esc(a.what)}<small>${esc(a.date)}</small></span><b class="${a.seeds < 0 ? 'neg' : ''}">${a.seeds > 0 ? '+' : ''}${fmt(a.seeds)}</b></div>`).join('');
+      `<div class="act"><span>${esc(a.what)}<small>${esc(a.date)}</small></span><b class="${a.seeds < 0 ? 'neg' : ''}">${a.pending ? 'Pending' : (a.seeds > 0 ? '+' : '') + fmt(a.seeds)}</b></div>`).join('');
   }
 
   function qr(text) { // shortcut: QR-style pattern seeded by the code, not scannable; swap in a QR library when staff scanning is built
@@ -768,6 +780,101 @@
     } else if (tab) go(SCREENS[tab.textContent.trim()]);
     else if (e.target.closest('.back')) go('phone-today');
     else if (e.target.closest('.q')) go('phone-detail');
+  });
+
+  /* What every quest and promotion button does.
+     shortcut: platform links are searches for "Roots Bangsar" and INLINE_URL is Inline's diner site; swap in Roots'
+     exact Google review link, social profiles and Inline booking link when available. */
+  const enc = encodeURIComponent('Roots Bangsar');
+  const INLINE_URL = 'https://dining.inline.app/';
+  const REVIEW = [['Google', `https://www.google.com/maps/search/?api=1&query=${enc}`],
+    ['Xiaohongshu 小红书', `https://www.xiaohongshu.com/search_result?keyword=${enc}`],
+    ['Instagram', 'https://www.instagram.com/explore/tags/rootsquest/'],
+    ['Facebook', `https://www.facebook.com/search/top?q=${enc}`],
+    ['TripAdvisor', `https://www.tripadvisor.com.my/Search?q=${enc}`]];
+  const POST = [['Instagram', 'https://www.instagram.com/'], ['Xiaohongshu 小红书', 'https://www.xiaohongshu.com/'],
+    ['TikTok', 'https://www.tiktok.com/'], ['Facebook', 'https://www.facebook.com/']];
+  const today = () => new Date().toISOString().slice(0, 10);
+  const plats = list => `<div class="plats">${list.map(([n, u]) =>
+    `<a class="plat" href="${u}" target="_blank" rel="noopener" data-plat="${esc(n)}">${esc(n)}<span>OPEN ↗</span></a>`).join('')}</div>`;
+
+  const act = document.createElement('div');
+  act.className = 'sheet'; act.setAttribute('role', 'dialog'); act.setAttribute('aria-modal', 'true'); act.setAttribute('aria-labelledby', 'act-title');
+  act.innerHTML = '<div class="card"><h3 id="act-title"></h3><p id="act-sub"></p><div id="act-body"></div><button class="start" type="button">Close</button></div>';
+  act.querySelector('.start').addEventListener('click', closeSheet);
+  function sheet(from, kind, title, sub, body) {
+    from.closest('.phone').appendChild(act);
+    act.dataset.kind = kind;
+    act.querySelector('#act-title').textContent = title;
+    act.querySelector('#act-sub').textContent = sub;
+    act.querySelector('#act-body').innerHTML = body;
+    act.classList.add('open');
+    act.querySelector('.start').focus();
+  }
+  function toast(msg, from) {
+    const t = document.createElement('div');
+    t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+    from.closest('.phone').appendChild(t);
+    setTimeout(() => t.remove(), 2800);
+  }
+  function logActivity(entry) {
+    ME.local.unshift({ date: today(), ...entry });
+    if (ME.phone) store('rq-act-' + ME.phone, JSON.stringify(ME.local));
+    renderHub();
+  }
+  async function invite(from) {
+    const url = location.origin + location.pathname + '?ref=' + encodeURIComponent((ME.phone || 'roots').slice(-4));
+    const text = `Come eat at Roots Bangsar with me! Use my link and we both earn seeds: ${url}`;
+    if (navigator.share) {
+      try { await navigator.share({ title: 'Roots Quest', text, url }); return; }
+      catch (e) { if (e.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(text); toast('Invite link copied. Paste it to a friend.', from); }
+    catch { window.prompt('Copy this invite and send it to a friend:', text); }
+  }
+  function counterCode(from, title) {
+    const code = 'RQ-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+    sheet(from, 'counter', title, 'Show this at the counter when you order.',
+      `<svg class="qr" viewBox="0 0 21 21" role="img" aria-label="Offer QR code">${qr(code)}</svg><div class="code">${code}</div>`);
+  }
+
+  const ACTIONS = {
+    friend: b => invite(b),
+    review: b => sheet(b, 'review', 'Where will you review?', 'Pick any platform. Seeds land once staff see your review, whatever stars you give.', plats(REVIEW)),
+    snap: b => sheet(b, 'post', 'Post your plate shot', 'Tag @roots and use #RootsQuest, then show staff your post.',
+      plats(POST) + '<div class="plats"><button type="button" class="plat" data-copy="#RootsQuest @roots">Copy “#RootsQuest @roots”<span>COPY</span></button></div>'),
+    pass: b => sheet(b, 'pass', 'Signatures to try', 'Each new one stamps your Passport and earns +60 seeds.',
+      `<ol class="tlist">${MENU.filter(d => !d.tried && !d.a.some(x => prefs.avoid.includes(x))).map(d => `<li>${esc(d.n)}<span>${esc(d.c)}</span></li>`).join('')}</ol>`),
+    table: b => sheet(b, 'table', 'Table 7 progress', 'Your whole table’s bill counts together.',
+      `<div class="tier"><b>RM112 of RM150</b><div class="tb"><span style="width:75%"></span></div>
+       <ol class="tlist"><li>RM150 · dessert to share<span>RM38 to go</span></li><li>RM300 · round of kombucha<span>RM188 to go</span></li><li>RM500 · a jar each<span>RM388 to go</span></li></ol></div>`),
+    streak: () => window.open(INLINE_URL, '_blank', 'noopener')
+  };
+  $('d-cta').addEventListener('click', e => ACTIONS[e.currentTarget.dataset.q]?.(e.currentTarget));
+
+  act.addEventListener('click', async e => {
+    const copy = e.target.closest('[data-copy]');
+    if (copy) {
+      try { await navigator.clipboard.writeText(copy.dataset.copy); toast('Copied. Paste it into your caption.', copy); }
+      catch { window.prompt('Copy this into your caption:', copy.dataset.copy); }
+      return;
+    }
+    const p = e.target.closest('.plat[data-plat]'); if (!p) return;
+    const kind = act.dataset.kind, where = p.dataset.plat;
+    const qid = kind === 'review' ? 'review' : 'snap', q = Q.find(x => x.id === qid);
+    q.steps[1][2] = true;
+    openQuest(qid);
+    logActivity({ what: `${kind === 'review' ? 'Review' : 'Plate shot'} on ${where} · awaiting check`, seeds: 0, pending: true });
+    toast(`Opening ${where}. Seeds land after staff check your ${kind === 'review' ? 'review' : 'post'}.`, p);
+    closeSheet();
+  });
+
+  $('promos').addEventListener('click', e => {
+    const b = e.target.closest('.cta'); if (!b) return;
+    const title = b.closest('.promo').querySelector('h4').textContent, label = b.textContent;
+    if (label === 'Book on Inline') window.open(INLINE_URL, '_blank', 'noopener');
+    else if (label === 'Invite a friend') invite(b);
+    else counterCode(b, title);
   });
 
   Promise.all(['data.json', 'demo-members.json'].map(f => fetch(f, { cache: 'no-store' }).then(r => r.json()))).then(([d, members]) => {
