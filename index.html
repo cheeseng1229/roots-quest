@@ -223,6 +223,41 @@
   .sheet .code { font: 700 20px/1 var(--mono); letter-spacing: 0.12em; }
   .sheet .start { margin: 16px 0 0; width: 100%; }
   .empty { font: 12px/1.5 var(--mono); color: var(--muted); padding: 20px 8px; text-align: center; }
+  .linkbtn { all: unset; cursor: pointer; display: block; margin: 6px auto 0; font: 500 11px/1 var(--mono); color: var(--muted); text-decoration: underline; }
+  .linkbtn:focus-visible { outline: 2px solid var(--turmeric); outline-offset: 2px; }
+
+  /* App mode: one phone at a time with working tabs (?app, phone-sized screens, or the stage-bar button) */
+  .login .fl { display: block; font: 500 10px/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: rgba(243,241,230,0.6); margin: 12px 0 7px; }
+  .login .fi { width: 100%; font: 600 16px/1 var(--sans); color: #f3f1e6; background: rgba(243,241,230,0.08); border: 1.5px solid rgba(243,241,230,0.22); border-radius: 14px; padding: 13px 14px; }
+  .login .fi:focus { outline: none; border-color: var(--turmeric); }
+  .login .err { min-height: 18px; margin: 8px 0 0; font: 500 12px/1.4 var(--sans); color: #ff9a85; }
+  .login .start { margin: 6px 0 14px; width: 100%; }
+  .demo-accts { display: grid; gap: 6px; margin-top: 8px; }
+  .demo-accts button { all: unset; cursor: pointer; display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px; border-radius: 12px; background: rgba(243,241,230,0.08); font: 600 12.5px/1.2 var(--sans); color: #f3f1e6; }
+  .demo-accts button small { font: 500 10.5px/1.2 var(--mono); color: rgba(243,241,230,0.6); }
+  .demo-accts button:focus-visible { outline: 2px solid var(--turmeric); }
+  .back { border: 0; padding: 0; font: inherit; cursor: pointer; }
+  .topbar .linkbtn { margin: 0 0 0 auto; }
+  .act { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 4px; border-top: 1px solid var(--line); font-size: 12.5px; }
+  .act small { display: block; font: 500 10px/1.3 var(--mono); color: var(--muted); }
+  .act b { font: 700 12px/1 var(--mono); color: #3f6e24; }
+  .act b.neg { color: #a8401f; }
+  .tryapp { all: unset; cursor: pointer; font: 700 11px/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); background: var(--turmeric); padding: 10px 14px; border-radius: 999px; }
+  .tryapp:focus-visible { outline: 2px solid var(--stage-fg); outline-offset: 2px; }
+  .cover .start { margin: 18px 0 0; }
+  body.app .phone:not(.current), body.app .map { display: none; }
+  body.app .tab, body.app .back { cursor: pointer; }
+  body.app .tab:focus-visible, body.app .back:focus-visible { outline: 2px solid var(--turmeric); outline-offset: 2px; border-radius: 8px; }
+  @media (max-width: 480px) {
+    body.app { padding: 0; }
+    body.app .stage-bar, body.app .status { display: none; }
+    body.app .phones { padding: 0; }
+    body.app .phone { width: 100%; height: 100dvh; padding: 0; border-radius: 0; box-shadow: none; }
+    body.app .phone::before { display: none; }
+    body.app .screen { border-radius: 0; padding-top: env(safe-area-inset-top, 0px); }
+    body.app .phone .sheet { inset: 0; border-radius: 0; }
+    body.app .sheet .card { border-radius: 28px 28px 0 0; padding-bottom: max(30px, env(safe-area-inset-bottom, 0px)); }
+  }
 
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
@@ -245,12 +280,32 @@
 </svg>
 
 <div class="stage-bar" data-od-id="stage-bar">
-  <span>Hi-fi prototype · iPhone</span>
+  <button class="tryapp" id="mode" type="button">Try the app ▸</button>
   <span class="word">roots<i>.</i>quest</span>
   <span>Roots Bangsar · 6 screens</span>
 </div>
 
 <div class="phones" data-od-id="stage">
+
+  <!-- Phone 0: demo login (fictional accounts from the Lark mock-up, exported to demo-members.json) -->
+  <div class="phone" data-od-id="phone-login">
+    <div class="screen cover">
+      <div class="status"><span>7:41</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
+      <form class="body login" id="login" novalidate>
+        <span class="eyebrow"><span class="dot"></span>DEMO LOGIN · FICTIONAL ACCOUNTS</span>
+        <h1>Welcome <em>back</em>.</h1>
+        <p class="lede">Log in with your phone number to see your seeds, rewards and offers.</p>
+        <label class="fl" for="ph">Phone number</label>
+        <input class="fi" id="ph" type="tel" inputmode="tel" autocomplete="off" placeholder="+60 12-000 0004">
+        <label class="fl" for="otp">Code we sent you</label>
+        <input class="fi" id="otp" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="4 digits">
+        <p class="err" id="login-err" role="alert"></p>
+        <button class="start" type="submit">Log in</button>
+        <p class="tip">Demo: every code is <b>1234</b>. Or tap an account:</p>
+        <div class="demo-accts" id="demo-accts"></div>
+      </form>
+    </div>
+  </div>
 
   <!-- Phone 1: cover -->
   <div class="phone" data-od-id="phone-cover">
@@ -271,6 +326,7 @@
           <span class="on"><svg><use href="#leaf" color="#fff"/></svg></span><span class="on"><svg><use href="#leaf" color="#fff"/></svg></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
         </div>
         <div class="seedcap">Welcome gift: 2 seeds already on your card. 8 visits to a free mains.</div>
+        <button class="start" id="cover-go" type="button">Open Roots Quest</button>
       </div>
       <div class="peek" aria-hidden="true"><div></div><div></div><div></div></div>
     </div>
@@ -280,7 +336,7 @@
   <div class="phone" data-od-id="phone-taste">
     <div class="screen">
       <div class="status"><span>7:40</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
-      <div class="topbar"><span class="back" aria-hidden="true">←</span><span>TASTE PROFILE · +40 SEEDS</span></div>
+      <div class="topbar"><button type="button" class="back" aria-label="Back">←</button><span>TASTE PROFILE · +40 SEEDS</span><button type="button" class="linkbtn" id="logout">Log out</button></div>
       <div class="tscroll" data-od-id="taste-form">
         <h2 class="th">How do you like to eat?</h2>
         <p class="tsub">A few taps. We use it to pick dishes for you and to tell staff about allergies.</p>
@@ -310,14 +366,14 @@
     <div class="screen">
       <div class="status"><span>7:42</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
       <div class="head" data-od-id="today-head">
-        <div><div class="hi">Selamat petang</div><h2>Aisyah, table 7</h2></div>
+        <div><div class="hi" id="t-hi">Selamat petang</div><h2 id="t-name">Aisyah, table 7</h2></div>
         <div class="streak" title="3-week visit streak"><svg width="13" height="13"><use href="#flame"/></svg>3 WK</div>
       </div>
       <div class="ribbon" data-od-id="level-ribbon">
-        <div class="lv">L4</div>
-        <div><div class="label">Level 4 of 6</div><div class="name">Sapling</div></div>
-        <div class="xp">1,240 / 2,000<br>seeds</div>
-        <div class="bar"><span></span></div>
+        <div class="lv" id="r-lv">L4</div>
+        <div><div class="label" id="r-label">Level 4 of 6</div><div class="name" id="r-name">Sapling</div></div>
+        <div class="xp" id="r-xp">1,240 / 2,000<br>seeds</div>
+        <div class="bar"><span id="r-bar"></span></div>
       </div>
       <div class="sub">6 quests open tonight · earn up to <span class="pill">+490 seeds</span></div>
       <div class="quests" data-od-id="quests" role="group" aria-label="Tonight's quests"></div>
@@ -329,13 +385,22 @@
         <div class="tab"><svg><use href="#me"/></svg>Me</div>
       </nav>
     </div>
+    <div class="sheet" id="card-sheet" role="dialog" aria-modal="true" aria-labelledby="card-title">
+      <div class="card">
+        <h3 id="card-title">Your Roots card</h3>
+        <p id="card-sub"></p>
+        <svg class="qr" id="card-qr" viewBox="0 0 21 21" role="img" aria-label="Member QR code"></svg>
+        <p>Staff scan this at the table to add seeds and verify quests.</p>
+        <button class="start" type="button">Done</button>
+      </div>
+    </div>
   </div>
 
   <!-- Phone 3: quest detail -->
   <div class="phone" data-od-id="phone-detail">
     <div class="screen detail">
       <div class="status"><span>7:43</span><span class="right">5G<svg width="22" height="11" viewBox="0 0 22 11"><rect x=".5" y=".5" width="19" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="7" rx="1.2" fill="currentColor"/></svg></span></div>
-      <div class="topbar"><span class="back" aria-hidden="true">←</span><span id="d-count">QUEST</span></div>
+      <div class="topbar"><button type="button" class="back" aria-label="Back">←</button><span id="d-count">QUEST</span></div>
       <div class="hero" id="d-hero" data-od-id="detail-hero">
         <span class="stamp"><small>REWARD</small><span id="d-xp"></span></span>
         <span class="badge" id="d-badge"></span>
@@ -542,8 +607,11 @@
   console.assert(!rank(prefs).top.some(r => r.d.a.includes('nuts')), 'allergen filter failed');
 
   /* Hub: rewards and promotions come from data.json, exported from the Lark base by sync.py.
-     shortcut: the guest's seed balance and segment are demo values; the real app reads them from the Lark Seed Ledger. */
-  const ME = { seeds: 1240, segment: 'Champion' };
+     shortcut: demo login; each fictional member's data comes from demo-members.json and redemptions are saved in this
+     browser only. The real app authenticates by SMS and writes seeds and redemptions to the Lark Seed Ledger via a server. */
+  const ME = { phone: null, seeds: 1240, segment: 'Champion', activity: [], local: [] };
+  const load = k => { try { return localStorage.getItem(k); } catch { return null; } };
+  const store = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} };
   let HUB = null, filter = 'foryou';
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const fmt = n => n.toLocaleString('en-MY');
@@ -579,6 +647,9 @@
     $('bal-hint').textContent = next ? `${fmt(next.seeds - ME.seeds)} more for ${next.name}` : 'Enough for any reward';
     $('rewards').innerHTML = (best ? `<div class="hublabel"><span>Best for you</span><span class="ai">TASTE AI</span></div>${rewardRow(best, true)}` : '') +
       `<div class="hublabel"><span>All rewards</span><span>${rs.length}</span></div>` + rs.filter(r => r !== best).map(r => rewardRow(r)).join('');
+    const act = [...ME.local, ...ME.activity].slice(0, 8);
+    if (act.length) $('rewards').innerHTML += `<div class="hublabel"><span>Recent activity</span></div>` + act.map(a =>
+      `<div class="act"><span>${esc(a.what)}<small>${esc(a.date)}</small></span><b class="${a.seeds < 0 ? 'neg' : ''}">${a.seeds > 0 ? '+' : ''}${fmt(a.seeds)}</b></div>`).join('');
   }
 
   function qr(text) { // shortcut: QR-style pattern seeded by the code, not scannable; swap in a QR library when staff scanning is built
@@ -595,11 +666,13 @@
     return out;
   }
 
-  const closeSheet = () => $('sheet').classList.remove('open');
+  const closeSheet = () => document.querySelectorAll('.sheet.open').forEach(s => s.classList.remove('open'));
   $('rewards').addEventListener('click', e => {
     const b = e.target.closest('.redeem'); if (!b || b.disabled) return;
     const code = 'RQ-' + Math.random().toString(36).slice(2, 6).toUpperCase();
     ME.seeds -= +b.dataset.seeds; // demo: the real deduction is written to the Lark Seed Ledger when staff scan the code
+    ME.local.unshift({ what: b.dataset.name + ' · ' + code, date: new Date().toISOString().slice(0, 10), seeds: -b.dataset.seeds });
+    if (ME.phone) { store('rq-seeds-' + ME.phone, ME.seeds); store('rq-act-' + ME.phone, JSON.stringify(ME.local)); }
     $('sheet-title').textContent = b.dataset.name;
     $('code').textContent = code;
     $('qr').innerHTML = qr(code);
@@ -607,7 +680,7 @@
     $('sheet-done').focus();
     renderHub();
   });
-  $('sheet-done').addEventListener('click', closeSheet);
+  document.querySelectorAll('.sheet .start').forEach(b => b.addEventListener('click', closeSheet));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
   document.querySelector('.seg').addEventListener('click', e => {
     const b = e.target.closest('.chip'); if (!b) return;
@@ -615,10 +688,101 @@
     document.querySelectorAll('.seg .chip').forEach(c => c.setAttribute('aria-pressed', c === b));
     renderHub();
   });
-  fetch('data.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
-    HUB = d; renderHub();
+
+  /* Demo login + app mode: one phone at a time with working tabs. */
+  let DEMO = {};
+  const LARK = { friend: 'Bring a first-timer', review: 'Honest Google review', snap: 'Plate shot #RootsQuest',
+                 pass: 'Passport: try 5 Signatures', table: 'Table Quest: RM150 together', streak: 'Weekly streak: 4 weeks' };
+  const norm = s => '+' + String(s).replace(/\D/g, '').replace(/^0/, '60');
+  const SCREENS = { Today: 'phone-today', New: 'phone-new', Rewards: 'phone-rewards', Me: 'phone-taste' };
+  const inApp = () => document.body.classList.contains('app');
+
+  function go(id) {
+    if (!ME.phone && id !== 'phone-cover') id = 'phone-login';
+    closeSheet();
+    document.querySelectorAll('.phone').forEach(p => p.classList.toggle('current', p.dataset.odId === id));
+    window.scrollTo(0, 0);
+  }
+  function setApp(on) {
+    document.body.classList.toggle('app', on);
+    $('mode').textContent = on ? 'See all screens' : 'Try the app ▸';
+    if (on) go('phone-today');
+  }
+
+  function applyMember(m) {
+    const h = new Date().getHours();
+    $('t-hi').textContent = h < 12 ? 'Selamat pagi' : h < 19 ? 'Selamat petang' : 'Selamat malam';
+    $('t-name').textContent = 'Hi, ' + m.first;
+    $('r-lv').textContent = 'L' + m.level;
+    $('r-label').textContent = `Level ${m.level} of 6`;
+    $('r-name').textContent = m.levelName;
+    $('r-xp').innerHTML = `${fmt(m.earned)} / ${fmt(m.next)}<br>seeds`;
+    $('r-bar').style.width = Math.min(100, m.earned / m.next * 100) + '%';
+    grid.querySelectorAll('.q').forEach(b => {
+      const q = Q.find(x => x.id === b.dataset.id), n = m.quests[LARK[q.id]] || 0;
+      b.querySelector('.meta').textContent = (n ? `Done ${n}× · ` : '') + q.meta;
+    });
+    prefs.diet = [m.diet]; prefs.spice = [m.spice];
+    if (m.cuisines.length) prefs.cuisine = [...m.cuisines];
+    document.querySelectorAll('.chips[data-key]').forEach(box =>
+      box.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', prefs[box.dataset.key].includes(c.dataset.v))));
+    renderPicks(); renderHub();
+  }
+
+  function login(phone) {
+    const m = DEMO[phone]; if (!m) return false;
+    const saved = load('rq-seeds-' + phone);
+    Object.assign(ME, { phone, segment: m.segment, activity: m.activity, seeds: saved === null ? m.seeds : +saved,
+                        local: JSON.parse(load('rq-act-' + phone) || '[]'), m });
+    store('rq-phone', phone);
+    applyMember(m);
+    go('phone-today');
+    return true;
+  }
+
+  $('login').addEventListener('submit', e => {
+    e.preventDefault();
+    const phone = norm($('ph').value), err = $('login-err');
+    if (!DEMO[phone]) { err.textContent = 'No demo account with that number. Tap one below.'; return; }
+    if ($('otp').value.trim() !== '1234') { err.textContent = 'Wrong code. In the demo every code is 1234.'; return; }
+    err.textContent = ''; login(phone);
+  });
+  $('demo-accts').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    $('ph').value = b.dataset.phone; $('otp').value = '1234';
+    $('login').requestSubmit();
+  });
+  $('logout').addEventListener('click', () => { store('rq-phone', null); ME.phone = null; $('ph').value = $('otp').value = ''; go('phone-login'); });
+
+  $('mode').addEventListener('click', () => setApp(!inApp()));
+  $('cover-go').addEventListener('click', () => { if (!inApp()) setApp(true); else go('phone-today'); });
+  document.querySelectorAll('.tab').forEach(t => { t.setAttribute('role', 'button'); t.tabIndex = 0; });
+  document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.classList?.contains('tab')) e.target.click(); });
+  document.addEventListener('click', e => {
+    if (!inApp()) return;
+    const tab = e.target.closest('.tab');
+    if (tab && tab.classList.contains('center')) {
+      $('card-sub').textContent = ME.m ? `${ME.m.name} · L${ME.m.level} ${ME.m.levelName} · ${fmt(ME.seeds)} seeds` : '';
+      $('card-qr').innerHTML = qr(ME.phone || 'guest');
+      go('phone-today'); $('card-sheet').classList.add('open');
+    } else if (tab) go(SCREENS[tab.textContent.trim()]);
+    else if (e.target.closest('.back')) go('phone-today');
+    else if (e.target.closest('.q')) go('phone-detail');
+  });
+
+  Promise.all(['data.json', 'demo-members.json'].map(f => fetch(f, { cache: 'no-store' }).then(r => r.json()))).then(([d, members]) => {
+    HUB = d; DEMO = members;
+    const picks = ['Champion', 'Win back - valuable', 'New member', 'One-timer']
+      .map(s => Object.entries(DEMO).find(([, m]) => m.segment === s)).filter(Boolean);
+    $('demo-accts').innerHTML = picks.map(([p, m]) =>
+      `<button type="button" data-phone="${esc(p)}">${esc(m.name)} <small>${esc(m.segment)} · ${fmt(m.seeds)} seeds</small></button>`).join('');
+    renderHub();
+    const session = load('rq-phone');
+    if (session && DEMO[session]) login(session);
+    console.assert(norm('012-000 0004') === '+60120000004' && norm('+60 12-000 0004') === '+60120000004', 'phone normaliser');
     console.assert(!$('rewards').querySelector('.best .redeem:disabled'), 'best-for-you reward must be affordable');
   }).catch(() => { $('promos').innerHTML = $('rewards').innerHTML = '<p class="empty">Couldn’t load offers right now.</p>'; });
+  setApp(true);
 </script>
 </body>
 </html>

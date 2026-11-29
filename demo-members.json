@@ -1,0 +1,1863 @@
+{
+ "+60120000000": {
+  "name": "Aisyah A.",
+  "first": "Aisyah",
+  "segment": "Champion",
+  "diet": "mostly",
+  "cuisines": [
+   "Malaysian",
+   "Italian"
+  ],
+  "spice": "3",
+  "seeds": 180,
+  "earned": 580,
+  "level": 3,
+  "levelName": "Seedling",
+  "next": 1000,
+  "quests": {
+   "Table Quest: RM150 together": 1,
+   "Bring a first-timer": 1,
+   "Passport: try 5 Signatures": 2,
+   "Taste profile": 2
+  },
+  "activity": [
+   {
+    "date": "2026-11-28",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-11-25",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   },
+   {
+    "date": "2026-11-17",
+    "what": "RM10 dining voucher",
+    "seeds": -400
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Referral",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-07",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-15",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-13",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000001": {
+  "name": "Wei Ling B.",
+  "first": "Wei",
+  "segment": "Champion",
+  "diet": "all",
+  "cuisines": [
+   "Thai",
+   "Japanese"
+  ],
+  "spice": "3",
+  "seeds": 110,
+  "earned": 710,
+  "level": 3,
+  "levelName": "Seedling",
+  "next": 1000,
+  "quests": {
+   "Bring a first-timer": 2,
+   "Taste profile": 1,
+   "Table Quest: RM150 together": 2,
+   "Plate shot #RootsQuest": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-28",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   },
+   {
+    "date": "2026-11-24",
+    "what": "Grandma Laksa Pizza 9\"",
+    "seeds": -600
+   },
+   {
+    "date": "2026-11-07",
+    "what": "Referral",
+    "seeds": 120
+   },
+   {
+    "date": "2026-11-01",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-10-21",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-16",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-05",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-10-01",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   }
+  ]
+ },
+ "+60120000002": {
+  "name": "Arjun C.",
+  "first": "Arjun",
+  "segment": "Champion",
+  "diet": "all",
+  "cuisines": [
+   "Thai",
+   "Japanese"
+  ],
+  "spice": "2",
+  "seeds": 580,
+  "earned": 580,
+  "level": 3,
+  "levelName": "Seedling",
+  "next": 1000,
+  "quests": {
+   "Honest Google review": 2,
+   "Passport: try 5 Signatures": 1,
+   "Plate shot #RootsQuest": 2,
+   "Bring a first-timer": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-21",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-11-19",
+    "what": "Referral",
+    "seeds": 120
+   },
+   {
+    "date": "2026-11-01",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-10-19",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-10-07",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-19",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-09-14",
+    "what": "Welcome",
+    "seeds": 20
+   },
+   {
+    "date": "2026-09-07",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   }
+  ]
+ },
+ "+60120000003": {
+  "name": "Mei D.",
+  "first": "Mei",
+  "segment": "Champion",
+  "diet": "vegan",
+  "cuisines": [
+   "Italian",
+   "Japanese"
+  ],
+  "spice": "0",
+  "seeds": 380,
+  "earned": 630,
+  "level": 3,
+  "levelName": "Seedling",
+  "next": 1000,
+  "quests": {
+   "Honest Google review": 1,
+   "Plate shot #RootsQuest": 1,
+   "Table Quest: RM150 together": 3,
+   "Bring a first-timer": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-13",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-10-31",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-21",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-10",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000004": {
+  "name": "Hafiz E.",
+  "first": "Hafiz",
+  "segment": "Champion",
+  "diet": "vegan",
+  "cuisines": [
+   "Japanese",
+   "Korean"
+  ],
+  "spice": "3",
+  "seeds": 780,
+  "earned": 780,
+  "level": 3,
+  "levelName": "Seedling",
+  "next": 1000,
+  "quests": {
+   "Table Quest: RM150 together": 2,
+   "Bring a first-timer": 1,
+   "Honest Google review": 1,
+   "Taste profile": 2
+  },
+  "activity": [
+   {
+    "date": "2026-11-13",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-11-10",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-16",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-21",
+    "what": "Referral",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-19",
+    "what": "Welcome",
+    "seeds": 20
+   },
+   {
+    "date": "2026-09-16",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-13",
+    "what": "Taste profile",
+    "seeds": 40
+   }
+  ]
+ },
+ "+60120000005": {
+  "name": "Priya F.",
+  "first": "Priya",
+  "segment": "Champion",
+  "diet": "veg",
+  "cuisines": [
+   "Italian",
+   "Malaysian"
+  ],
+  "spice": "3",
+  "seeds": 450,
+  "earned": 450,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Passport: try 5 Signatures": 1,
+   "Taste profile": 1,
+   "Bring a first-timer": 1,
+   "Honest Google review": 2,
+   "Plate shot #RootsQuest": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-16",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-11-07",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-10-23",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-21",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-10-09",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-08",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-09-05",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000006": {
+  "name": "Jun Hao G.",
+  "first": "Jun",
+  "segment": "Champion",
+  "diet": "veg",
+  "cuisines": [
+   "Japanese",
+   "Thai"
+  ],
+  "spice": "0",
+  "seeds": 180,
+  "earned": 480,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Taste profile": 1,
+   "Bring a first-timer": 1,
+   "Honest Google review": 1,
+   "Table Quest: RM150 together": 1,
+   "Plate shot #RootsQuest": 2
+  },
+  "activity": [
+   {
+    "date": "2026-11-26",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Box of drip coffee",
+    "seeds": -300
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-10-05",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-04",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-09-15",
+    "what": "Welcome",
+    "seeds": 20
+   },
+   {
+    "date": "2026-09-08",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   }
+  ]
+ },
+ "+60120000007": {
+  "name": "Nurul H.",
+  "first": "Nurul",
+  "segment": "Champion",
+  "diet": "all",
+  "cuisines": [
+   "Korean",
+   "Japanese"
+  ],
+  "spice": "3",
+  "seeds": 320,
+  "earned": 620,
+  "level": 3,
+  "levelName": "Seedling",
+  "next": 1000,
+  "quests": {
+   "Taste profile": 2,
+   "Table Quest: RM150 together": 2,
+   "Honest Google review": 2
+  },
+  "activity": [
+   {
+    "date": "2026-11-26",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-10-24",
+    "what": "Box of drip coffee",
+    "seeds": -300
+   },
+   {
+    "date": "2026-10-10",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-23",
+    "what": "Referral",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-11",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-09",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   }
+  ]
+ },
+ "+60120000008": {
+  "name": "Daniel I.",
+  "first": "Daniel",
+  "segment": "Loyal - keep warm",
+  "diet": "all",
+  "cuisines": [
+   "Thai",
+   "Japanese"
+  ],
+  "spice": "3",
+  "seeds": 310,
+  "earned": 310,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Plate shot #RootsQuest": 1,
+   "Table Quest: RM150 together": 1,
+   "Passport: try 5 Signatures": 2
+  },
+  "activity": [
+   {
+    "date": "2026-11-14",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-11-14",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-11-09",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-14",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000009": {
+  "name": "Siew Mei J.",
+  "first": "Siew",
+  "segment": "Loyal - keep warm",
+  "diet": "all",
+  "cuisines": [
+   "Middle Eastern",
+   "Korean"
+  ],
+  "spice": "1",
+  "seeds": 170,
+  "earned": 420,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Plate shot #RootsQuest": 2,
+   "Weekly streak: 4 weeks": 1,
+   "Bring a first-timer": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-11",
+    "what": "Referral",
+    "seeds": 120
+   },
+   {
+    "date": "2026-11-07",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-11-01",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-11-01",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-10-08",
+    "what": "Weekly streak: 4 weeks",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-07",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000010": {
+  "name": "Imran K.",
+  "first": "Imran",
+  "segment": "Loyal - keep warm",
+  "diet": "vegan",
+  "cuisines": [
+   "Malaysian",
+   "Japanese"
+  ],
+  "spice": "2",
+  "seeds": 80,
+  "earned": 480,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Honest Google review": 2,
+   "Table Quest: RM150 together": 1,
+   "Weekly streak: 4 weeks": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-26",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-11-10",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Referral",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-21",
+    "what": "RM10 dining voucher",
+    "seeds": -400
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-15",
+    "what": "Welcome",
+    "seeds": 20
+   },
+   {
+    "date": "2026-09-10",
+    "what": "Weekly streak: 4 weeks",
+    "seeds": 60
+   }
+  ]
+ },
+ "+60120000011": {
+  "name": "Kavitha L.",
+  "first": "Kavitha",
+  "segment": "Loyal - keep warm",
+  "diet": "all",
+  "cuisines": [
+   "Middle Eastern",
+   "Japanese"
+  ],
+  "spice": "3",
+  "seeds": 260,
+  "earned": 260,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Weekly streak: 4 weeks": 2,
+   "Honest Google review": 1,
+   "Taste profile": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-02",
+    "what": "Weekly streak: 4 weeks",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-21",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-16",
+    "what": "Welcome",
+    "seeds": 20
+   },
+   {
+    "date": "2026-09-10",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-06",
+    "what": "Weekly streak: 4 weeks",
+    "seeds": 60
+   }
+  ]
+ },
+ "+60120000012": {
+  "name": "Ethan M.",
+  "first": "Ethan",
+  "segment": "Loyal - keep warm",
+  "diet": "veg",
+  "cuisines": [
+   "Japanese",
+   "Middle Eastern"
+  ],
+  "spice": "2",
+  "seeds": 230,
+  "earned": 230,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Passport: try 5 Signatures": 1,
+   "Taste profile": 1,
+   "Plate shot #RootsQuest": 1,
+   "Weekly streak: 4 weeks": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-16",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-18",
+    "what": "Welcome",
+    "seeds": 20
+   },
+   {
+    "date": "2026-09-11",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-09-10",
+    "what": "Weekly streak: 4 weeks",
+    "seeds": 60
+   }
+  ]
+ },
+ "+60120000013": {
+  "name": "Farah N.",
+  "first": "Farah",
+  "segment": "Loyal - keep warm",
+  "diet": "all",
+  "cuisines": [
+   "Malaysian",
+   "Italian"
+  ],
+  "spice": "1",
+  "seeds": 90,
+  "earned": 340,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Honest Google review": 2,
+   "Bring a first-timer": 1,
+   "Taste profile": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-20",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-11-10",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-10-22",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Bring a first-timer",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-21",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-19",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000014": {
+  "name": "Kenji O.",
+  "first": "Kenji",
+  "segment": "Win back - valuable",
+  "diet": "all",
+  "cuisines": [
+   "Middle Eastern",
+   "Thai"
+  ],
+  "spice": "1",
+  "seeds": 210,
+  "earned": 210,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Taste profile": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-15",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-26",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-09-11",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000015": {
+  "name": "Lina P.",
+  "first": "Lina",
+  "segment": "Win back - valuable",
+  "diet": "vegan",
+  "cuisines": [
+   "Japanese",
+   "Korean"
+  ],
+  "spice": "0",
+  "seeds": 130,
+  "earned": 130,
+  "level": 1,
+  "levelName": "Seed",
+  "next": 200,
+  "quests": {
+   "Passport: try 5 Signatures": 1,
+   "Plate shot #RootsQuest": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-13",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-10-22",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000016": {
+  "name": "Ravi Q.",
+  "first": "Ravi",
+  "segment": "Win back - valuable",
+  "diet": "veg",
+  "cuisines": [
+   "Thai",
+   "Middle Eastern"
+  ],
+  "spice": "1",
+  "seeds": 0,
+  "earned": 250,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Honest Google review": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-18",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-09-12",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-11",
+    "what": "Welcome",
+    "seeds": 20
+   },
+   {
+    "date": "2026-09-05",
+    "what": "We miss you: come back",
+    "seeds": 150
+   }
+  ]
+ },
+ "+60120000017": {
+  "name": "Yasmin R.",
+  "first": "Yasmin",
+  "segment": "Win back - valuable",
+  "diet": "all",
+  "cuisines": [
+   "Japanese",
+   "Korean"
+  ],
+  "spice": "0",
+  "seeds": 0,
+  "earned": 250,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "We miss you: come back": 1,
+   "Honest Google review": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-31",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-10-16",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-10-10",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-13",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000018": {
+  "name": "Marcus S.",
+  "first": "Marcus",
+  "segment": "Win back - valuable",
+  "diet": "all",
+  "cuisines": [
+   "Korean",
+   "Japanese"
+  ],
+  "spice": "0",
+  "seeds": 0,
+  "earned": 250,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "We miss you: come back": 1,
+   "Honest Google review": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-19",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-10-07",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-09-07",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-02",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000019": {
+  "name": "Hui Min T.",
+  "first": "Hui",
+  "segment": "Win back - valuable",
+  "diet": "all",
+  "cuisines": [
+   "Italian",
+   "Japanese"
+  ],
+  "spice": "0",
+  "seeds": 40,
+  "earned": 290,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Table Quest: RM150 together": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-26",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-10-20",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-17",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-09-06",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000020": {
+  "name": "Amir U.",
+  "first": "Amir",
+  "segment": "Win back - valuable",
+  "diet": "vegan",
+  "cuisines": [
+   "Middle Eastern",
+   "Korean"
+  ],
+  "spice": "2",
+  "seeds": 230,
+  "earned": 230,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Passport: try 5 Signatures": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-05",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-10-05",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-09-06",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000021": {
+  "name": "Shalini V.",
+  "first": "Shalini",
+  "segment": "Win back - valuable",
+  "diet": "veg",
+  "cuisines": [
+   "Malaysian",
+   "Italian"
+  ],
+  "spice": "0",
+  "seeds": 40,
+  "earned": 290,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Table Quest: RM150 together": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-21",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-11-07",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-09-10",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000022": {
+  "name": "Zhi Wei W.",
+  "first": "Zhi",
+  "segment": "Win back - valuable",
+  "diet": "mostly",
+  "cuisines": [
+   "Japanese",
+   "Korean"
+  ],
+  "spice": "2",
+  "seeds": 230,
+  "earned": 230,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "We miss you: come back": 1,
+   "Passport: try 5 Signatures": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-31",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-10-09",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000023": {
+  "name": "Sofia X.",
+  "first": "Sofia",
+  "segment": "Win back - valuable",
+  "diet": "vegan",
+  "cuisines": [
+   "Japanese",
+   "Middle Eastern"
+  ],
+  "spice": "1",
+  "seeds": 210,
+  "earned": 210,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Taste profile": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-28",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-18",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-09-09",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000024": {
+  "name": "Irfan Y.",
+  "first": "Irfan",
+  "segment": "Win back - valuable",
+  "diet": "mostly",
+  "cuisines": [
+   "Malaysian",
+   "Japanese"
+  ],
+  "spice": "3",
+  "seeds": 220,
+  "earned": 220,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Honest Google review": 1,
+   "Table Quest: RM150 together": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-22",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-10-21",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-07",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000025": {
+  "name": "Grace Z.",
+  "first": "Grace",
+  "segment": "Win back - valuable",
+  "diet": "all",
+  "cuisines": [
+   "Thai",
+   "Japanese"
+  ],
+  "spice": "3",
+  "seeds": 230,
+  "earned": 230,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "We miss you: come back": 1,
+   "Passport: try 5 Signatures": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-10",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-09",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000026": {
+  "name": "Vikram A.",
+  "first": "Vikram",
+  "segment": "New member",
+  "diet": "all",
+  "cuisines": [
+   "Middle Eastern",
+   "Japanese"
+  ],
+  "spice": "1",
+  "seeds": 220,
+  "earned": 220,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Weekly streak: 4 weeks": 2,
+   "Honest Google review": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-18",
+    "what": "Weekly streak: 4 weeks",
+    "seeds": 60
+   },
+   {
+    "date": "2026-10-10",
+    "what": "Weekly streak: 4 weeks",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-15",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-09",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000027": {
+  "name": "Alya B.",
+  "first": "Alya",
+  "segment": "New member",
+  "diet": "all",
+  "cuisines": [
+   "Japanese",
+   "Middle Eastern"
+  ],
+  "spice": "1",
+  "seeds": 230,
+  "earned": 230,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Taste profile": 1,
+   "Plate shot #RootsQuest": 1,
+   "Table Quest: RM150 together": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-26",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-10-12",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-09-21",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-09",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000028": {
+  "name": "Jason C.",
+  "first": "Jason",
+  "segment": "New member",
+  "diet": "mostly",
+  "cuisines": [
+   "Middle Eastern",
+   "Malaysian"
+  ],
+  "spice": "3",
+  "seeds": 10,
+  "earned": 260,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Honest Google review": 1,
+   "Table Quest: RM150 together": 1,
+   "Taste profile": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-08",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-11-07",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-10-05",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000029": {
+  "name": "Mira D.",
+  "first": "Mira",
+  "segment": "New member",
+  "diet": "mostly",
+  "cuisines": [
+   "Middle Eastern",
+   "Thai"
+  ],
+  "spice": "3",
+  "seeds": 160,
+  "earned": 160,
+  "level": 1,
+  "levelName": "Seed",
+  "next": 200,
+  "quests": {
+   "Taste profile": 2,
+   "Weekly streak: 4 weeks": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-28",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-29",
+    "what": "Weekly streak: 4 weeks",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-05",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000030": {
+  "name": "Haziq E.",
+  "first": "Haziq",
+  "segment": "New member",
+  "diet": "vegan",
+  "cuisines": [
+   "Middle Eastern",
+   "Italian"
+  ],
+  "spice": "3",
+  "seeds": 50,
+  "earned": 300,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Table Quest: RM150 together": 1,
+   "Honest Google review": 2
+  },
+  "activity": [
+   {
+    "date": "2026-11-27",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-10-05",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-20",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-05",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000031": {
+  "name": "Chloe F.",
+  "first": "Chloe",
+  "segment": "New member",
+  "diet": "all",
+  "cuisines": [
+   "Italian",
+   "Malaysian"
+  ],
+  "spice": "0",
+  "seeds": 160,
+  "earned": 160,
+  "level": 1,
+  "levelName": "Seed",
+  "next": 200,
+  "quests": {
+   "Plate shot #RootsQuest": 2,
+   "Taste profile": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-23",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-10-21",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-10-10",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-09-08",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000032": {
+  "name": "Dinesh G.",
+  "first": "Dinesh",
+  "segment": "One-timer",
+  "diet": "all",
+  "cuisines": [
+   "Thai",
+   "Middle Eastern"
+  ],
+  "spice": "0",
+  "seeds": 210,
+  "earned": 210,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Taste profile": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-01",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-26",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-09-18",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000033": {
+  "name": "Ain H.",
+  "first": "Ain",
+  "segment": "One-timer",
+  "diet": "all",
+  "cuisines": [
+   "Japanese",
+   "Thai"
+  ],
+  "spice": "3",
+  "seeds": 40,
+  "earned": 290,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Table Quest: RM150 together": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-11",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-16",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-10-07",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-09-11",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000034": {
+  "name": "Ryan I.",
+  "first": "Ryan",
+  "segment": "One-timer",
+  "diet": "vegan",
+  "cuisines": [
+   "Middle Eastern",
+   "Japanese"
+  ],
+  "spice": "2",
+  "seeds": 230,
+  "earned": 230,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "We miss you: come back": 1,
+   "Passport: try 5 Signatures": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-26",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-10-08",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-07",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000035": {
+  "name": "Pooja J.",
+  "first": "Pooja",
+  "segment": "One-timer",
+  "diet": "all",
+  "cuisines": [
+   "Thai",
+   "Korean"
+  ],
+  "spice": "1",
+  "seeds": 210,
+  "earned": 210,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Taste profile": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-03",
+    "what": "Taste profile",
+    "seeds": 40
+   },
+   {
+    "date": "2026-09-24",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000036": {
+  "name": "Kai K.",
+  "first": "Kai",
+  "segment": "One-timer",
+  "diet": "vegan",
+  "cuisines": [
+   "Middle Eastern",
+   "Italian"
+  ],
+  "spice": "3",
+  "seeds": 40,
+  "earned": 290,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "We miss you: come back": 1,
+   "Table Quest: RM150 together": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-24",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Kombucha",
+    "seeds": -250
+   },
+   {
+    "date": "2026-09-13",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000037": {
+  "name": "Elena L.",
+  "first": "Elena",
+  "segment": "One-timer",
+  "diet": "all",
+  "cuisines": [
+   "Japanese",
+   "Malaysian"
+  ],
+  "spice": "1",
+  "seeds": 150,
+  "earned": 150,
+  "level": 1,
+  "levelName": "Seed",
+  "next": 200,
+  "quests": {
+   "Plate shot #RootsQuest": 1,
+   "Honest Google review": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-12",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-10-02",
+    "what": "Honest Google review",
+    "seeds": 80
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000038": {
+  "name": "Syafiq M.",
+  "first": "Syafiq",
+  "segment": "One-timer",
+  "diet": "mostly",
+  "cuisines": [
+   "Japanese",
+   "Italian"
+  ],
+  "spice": "0",
+  "seeds": 220,
+  "earned": 220,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Plate shot #RootsQuest": 1,
+   "We miss you: come back": 1
+  },
+  "activity": [
+   {
+    "date": "2026-11-04",
+    "what": "Plate shot #RootsQuest",
+    "seeds": 50
+   },
+   {
+    "date": "2026-10-04",
+    "what": "We miss you: come back",
+    "seeds": 150
+   },
+   {
+    "date": "2026-09-06",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ },
+ "+60120000039": {
+  "name": "Joanne N.",
+  "first": "Joanne",
+  "segment": "One-timer",
+  "diet": "all",
+  "cuisines": [
+   "Malaysian",
+   "Italian"
+  ],
+  "spice": "0",
+  "seeds": 200,
+  "earned": 200,
+  "level": 2,
+  "levelName": "Sprout",
+  "next": 500,
+  "quests": {
+   "Passport: try 5 Signatures": 1,
+   "Table Quest: RM150 together": 1
+  },
+  "activity": [
+   {
+    "date": "2026-10-16",
+    "what": "Passport: try 5 Signatures",
+    "seeds": 60
+   },
+   {
+    "date": "2026-09-10",
+    "what": "Table Quest: RM150 together",
+    "seeds": 120
+   },
+   {
+    "date": "2026-09-06",
+    "what": "Welcome",
+    "seeds": 20
+   }
+  ]
+ }
+}
