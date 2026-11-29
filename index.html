@@ -418,9 +418,11 @@
       if (d.s === spice && spice > 0) why.push('right at your spice level');
       if (p.diet[0] === 'all' && d.t.includes('rich')) { score += 1; why.push('hearty enough for meat lovers'); }
       if (!d.tried) { score += 1; why.push('new on your Passport, +60 seeds'); }
-      shown.push({ d, score, why, pct: Math.max(5, Math.min(98, Math.round(score / 9 * 100))) });
+      shown.push({ d, score, why });
     }
     shown.sort((x, y) => y.score - x.score);
+    const best = Math.max(shown[0]?.score ?? 1, 1); // match % is relative to tonight's best dish
+    shown.forEach(r => r.pct = Math.round(60 + 38 * Math.max(0, r.score) / best));
     return { top: shown.slice(0, 3), hidden };
   }
 
